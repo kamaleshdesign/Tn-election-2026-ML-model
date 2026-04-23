@@ -1,0 +1,235 @@
+acNo,constituency,district,prev_winner_party,prev_pct_2021,TVK_survey_est,P_SPA,P_NDA,P_TVK,P_NTK,predicted_winner,margin_pct,confidence,SPA_candidate,NDA_candidate,TVK_candidate,anti_incumb,manifesto_note,man_spa_signal,man_nda_signal,man_tvk_signal
+1,Gummidipoondi,Thiruvallur,DMK,57.4%,23.6%,58.8,15.8,22.4,2.9,SPA,36.4,🟢 SAFE,T.J. Govindarajan (DMK),V. Sudhakar (AIADMK),S. Vijayakumar,False,,32.0,26.3,41.7
+2,Ponneri,Thiruvallur,INC,45.0%,23.6%,58.8,15.8,22.4,2.9,SPA,36.4,🟢 SAFE,Durai Chandrasekar (INC),P. Balaraman (AIADMK),M.S. Ravi,False,,32.0,26.3,41.7
+3,Tiruttani,Thiruvallur,DMK,52.1%,23.6%,58.7,15.9,22.4,2.9,SPA,36.3,🟢 SAFE,D. Krishnamurthy (DMDK),G. Hari (AIADMK),M. Sathya Kumar,False,,32.0,26.3,41.7
+4,Thiruvallur,Thiruvallur,DMK,50.3%,23.6%,58.7,15.9,22.4,2.9,SPA,36.3,🟢 SAFE,V.G. Raajendran (DMK),Vee Ramanah (AIADMK),T. Arunkumar,False,,32.0,26.3,41.7
+5,Poonamallee,Thiruvallur,DMK,57.3%,23.6%,58.9,15.7,22.4,2.9,SPA,36.5,🟢 SAFE,A. Krishnaswamy (DMK),T.A. Elumalai (AMMK),R. Prakasam,False,,32.0,26.3,41.7
+6,Avadi,Thiruvallur,DMK,50.4%,23.6%,58.6,16.0,22.4,2.9,SPA,36.2,🟢 SAFE,S.M. Nasar (DMK),Rajasimha Mahendra (BJP),R. Ramesh Kumar,False,,32.0,26.3,41.7
+7,Maduravoyal,Thiruvallur,DMK,44.6%,23.6%,58.6,16.0,22.4,2.9,SPA,36.2,🟢 SAFE,K. Ganapathy (DMK),P. Benjamin (AIADMK),Rhevanth Charan,False,,32.0,26.3,41.7
+8,Ambattur,Thiruvallur,DMK,48.1%,23.6%,58.7,15.9,22.4,2.9,SPA,36.3,🟢 SAFE,A.P. Poornima (DMK),K.N. Sekar (PMK),G. Balamurugan,False,,32.0,26.3,41.7
+9,Madavaram,Thiruvallur,DMK,50.0%,23.6%,58.2,16.4,22.4,2.9,SPA,35.8,🟢 SAFE,S. Sudharsanam (DMK),V. Madhavaram Moorthy (AIADMK),M.L. Vijayprabhu,False,,32.0,26.3,41.7
+10,Thiruvottiyur,Thiruvallur,DMK,44.3%,23.6%,58.8,15.8,22.4,2.9,SPA,36.5,🟢 SAFE,L. Sundararaj (CPI(M)),K. Kuppan (AIADMK),N. Senthil Kumar,False,,32.0,26.3,41.7
+11,RK Nagar,Chennai,DMK,51.7%,27.9%,57.6,13.4,26.0,2.9,SPA,31.5,🟢 SAFE,J. John Ebenezer (DMK),R.S. Raajesh (AIADMK),N. Marie Wilson,False,TVK manifesto strongly resonates (urban/coastal),30.7,21.7,47.6
+12,Perambur,Chennai,DMK,52.9%,27.9%,57.6,13.4,26.0,2.9,SPA,31.6,🟢 SAFE,R.D. Shekar (DMK),M. Thilagabama (PMK),C. Joseph Vijay,False,TVK manifesto strongly resonates (urban/coastal),30.7,21.7,47.6
+13,Kolathur,Chennai,DMK,60.9%,27.9%,57.6,13.4,26.0,2.9,SPA,31.6,🟢 SAFE,M.K. Stalin (DMK),P. Santhana Krishnan (AIADMK),V.S. Babu,False,TVK manifesto strongly resonates (urban/coastal),30.7,21.7,47.6
+14,Villivakkam,Chennai,DMK,53.4%,27.9%,57.6,13.3,26.0,2.9,SPA,31.6,🟢 SAFE,Karthik Mohan (DMK),S.R. Vijayakumar (AIADMK),Aadhav Arjuna,False,TVK manifesto strongly resonates (urban/coastal),30.7,21.7,47.6
+15,Thiru-Vi-Ka-Nagar,Chennai,DMK,61.6%,27.9%,54.3,15.7,26.8,3.1,SPA,27.5,🟢 SAFE,K.S. Ravichandran (DMK),Porkodi Armstrong (AIADMK),M.R. Pallavi,True,TVK manifesto strongly resonates (urban/coastal),30.7,21.7,47.6
+16,Egmore,Chennai,DMK,58.3%,27.9%,57.6,13.3,26.0,2.9,SPA,31.6,🟢 SAFE,Tamilan Prasanna (DMK),R. Abishek (AIADMK),Rajmohan,False,TVK manifesto strongly resonates (urban/coastal),30.7,21.7,47.6
+17,Royapuram,Chennai,DMK,53.6%,27.9%,57.6,13.4,26.0,2.9,SPA,31.6,🟢 SAFE,A. Subair Khan (DMK),D. Jayakumar (AIADMK),K.V. Vijay Damu,False,TVK manifesto strongly resonates (urban/coastal),30.7,21.7,47.6
+18,Harbour,Chennai,DMK,58.9%,27.9%,57.7,13.3,26.0,2.9,SPA,31.6,🟢 SAFE,P.K. Sekarbabu (DMK),R. Manohar (AIADMK),P.S. Sinora Ashok,False,TVK manifesto strongly resonates (urban/coastal),30.7,21.7,47.6
+19,Chepauk-Thiruvallikeni,Chennai,DMK,68.9%,27.9%,57.6,13.4,26.0,2.9,SPA,31.5,🟢 SAFE,Udhayanidhi Stalin (DMK),Aadirajaram (AIADMK),D. Selvam,False,TVK manifesto strongly resonates (urban/coastal),30.7,21.7,47.6
+20,Thousand Lights,Chennai,DMK,53.4%,27.9%,57.6,13.3,26.0,2.9,SPA,31.6,🟢 SAFE,Ezhilan Naganathan (DMK),B. Valarmathi (AIADMK),J.C.D. Prabhakar,False,TVK manifesto strongly resonates (urban/coastal),30.7,21.7,47.6
+21,Anna Nagar,Chennai,DMK,49.0%,27.9%,57.6,13.4,26.0,2.9,SPA,31.6,🟢 SAFE,N. Chitrarasu (DMK),S. Gokula Indira (AIADMK),V.K. Ramkumar,False,TVK manifesto strongly resonates (urban/coastal),30.7,21.7,47.6
+22,Virugampakkam,Chennai,DMK,44.4%,27.9%,57.4,13.6,26.0,2.9,SPA,31.3,🟢 SAFE,A.M.V. Prabhakara Raja (DMK),V.N. Virugai Ravi (AIADMK),R. Sabarinathan,False,TVK manifesto strongly resonates (urban/coastal),30.7,21.7,47.6
+23,Saidapet,Chennai,DMK,50.4%,27.9%,57.4,13.6,26.0,2.9,SPA,31.4,🟢 SAFE,Subramanian MA (DMK),G. Senthamizhan (AMMK),M. Arul Prakasam,False,TVK manifesto strongly resonates (urban/coastal),30.7,21.7,47.6
+24,T Nagar,Chennai,DMK,41.1%,27.9%,55.3,14.9,26.7,3.0,SPA,28.6,🟢 SAFE,Raja Anbazhagan (DMK),B. Sathiyanarayanan (AIADMK),N. Anand,True,TVK manifesto strongly resonates (urban/coastal),30.7,21.7,47.6
+25,Mylapore,Chennai,DMK,45.0%,27.9%,57.5,13.5,26.0,2.9,SPA,31.5,🟢 SAFE,Velu Dha (DMK),Tamilisai Soundararajan (BJP),P. Venkataramanan,False,TVK manifesto strongly resonates (urban/coastal),30.7,21.7,47.6
+26,Velachery,Chennai,INC,39.2%,27.9%,57.6,13.3,26.0,2.9,SPA,31.6,🟢 SAFE,J.M.H. Aassan Maulaana (INC),M.K. Ashok (AIADMK),R. Kumar,False,TVK manifesto strongly resonates (urban/coastal),30.7,21.7,47.6
+27,Shozhinganallur,Chengalpattu,DMK,44.2%,25.7%,58.3,14.3,24.4,2.9,SPA,33.9,🟢 SAFE,S. Aravind Ramesh (DMK),K.P. Kandan (AIADMK),P. Ecr Saravanan,False,TVK manifesto strongly resonates (urban/coastal),32.0,22.5,45.5
+28,Alandur,Kancheepuram,DMK,49.1%,23.6%,58.8,15.8,22.4,2.9,SPA,36.4,🟢 SAFE,T.M. Anbarasan (DMK),S. Saravanan (AIADMK),M. Harish,False,,32.0,26.3,41.7
+29,Sriperumbudur,Kancheepuram,INC,43.7%,23.6%,58.6,16.0,22.4,2.9,SPA,36.2,🟢 SAFE,K. Selvaperunthagai (INC),K. Palani (AIADMK),K. Thennarasu,False,,32.0,26.3,41.7
+30,Pallavaram,Chengalpattu,DMK,47.5%,25.7%,58.3,14.4,24.4,2.9,SPA,33.9,🟢 SAFE,D. Murugesan (DMDK),V. Venkatesan (AIADMK),J. Kamatchi,False,TVK manifesto strongly resonates (urban/coastal),32.0,22.5,45.5
+31,Tambaram,Chengalpattu,DMK,46.9%,25.7%,58.3,14.3,24.4,2.9,SPA,33.9,🟢 SAFE,R.S. Kiruthika Devi (DMK),C. Rajendran (AIADMK),D. Sarathkumar,False,TVK manifesto strongly resonates (urban/coastal),32.0,22.5,45.5
+32,Chengalpattu,Chengalpattu,DMK,48.2%,25.7%,58.2,14.4,24.4,2.9,SPA,33.9,🟢 SAFE,Karthikdhandapani (DMK),M. Gajendran (AIADMK),S. Thiyagarajan,False,TVK manifesto strongly resonates (urban/coastal),32.0,22.5,45.5
+33,Thiruporur,Chengalpattu,VCK,41.8%,25.7%,58.3,14.3,24.4,2.9,SPA,33.9,🟢 SAFE,R. Panneerdoss (VCK),K. Balu (PMK),B. Vijayaraj,False,TVK manifesto strongly resonates (urban/coastal),32.0,22.5,45.5
+34,Cheyyur,Chengalpattu,VCK,46.5%,25.7%,58.3,14.3,24.4,2.9,SPA,33.9,🟢 SAFE,Sinthanai Selvan (VCK),E. Rajasekar (AIADMK),M.G.K. Mohan Raja,False,TVK manifesto strongly resonates (urban/coastal),32.0,22.5,45.5
+35,Madurantakam,Chengalpattu,ADMK,47.2%,25.7%,26.9,45.6,24.4,2.9,NDA,18.7,🟡 LIKELY,S. Amulu Ponmalar (DMK),K. Maragatham Kumaravel (AIADMK),Ezhil Katharine Ezhilmalai,False,,32.0,22.5,45.5
+36,Uthiramerur,Kancheepuram,DMK,44.4%,23.6%,58.8,15.8,22.4,2.9,SPA,36.5,🟢 SAFE,K. Sundar (DMK),P. Mageshkumar (PMK),J. Munirathinam,False,,32.0,26.3,41.7
+37,Kancheepuram,Kancheepuram,DMK,44.8%,23.6%,58.8,15.9,22.4,2.9,SPA,36.4,🟢 SAFE,Nithya Sugumar (DMK),V. Somasundaram (AIADMK),R.V. Ranjithkumar,False,,32.0,26.3,41.7
+38,Arakkonam,Ranipet,ADMK,50.3%,20.4%,28.1,48.4,20.5,2.9,NDA,20.3,🟢 SAFE,Ezhil Caroline (VCK),S. Ravi (AIADMK),V. Gandhiraj,False,,32.0,26.3,41.7
+39,Sholinghur,Ranipet,INC,49.5%,20.4%,59.5,17.0,20.5,2.9,SPA,39.0,🟢 SAFE,A.M. Munirathinam (INC),K. Saravanan (PMK),G. Kapil,False,,32.0,26.3,41.7
+40,Katpadi,Vellore,DMK,46.2%,22.5%,59.0,16.2,21.8,2.9,SPA,37.2,🟢 SAFE,Duraimurugan (DMK),V. Ramu (AIADMK),M. Sudhakar,False,,32.0,26.3,41.7
+41,Ranipet,Ranipet,DMK,50.2%,20.4%,59.4,17.1,20.5,2.9,SPA,38.9,🟢 SAFE,R. Gandhi (DMK),V.M. Karthikeyan (BJP),Thahira,False,,32.0,26.3,41.7
+42,Arcot,Ranipet,DMK,50.1%,20.4%,59.0,17.5,20.5,2.9,SPA,38.5,🟢 SAFE,J.L. Eswarappan (DMK),S.M. Sukumar (AIADMK),G. Vijay Mohan,False,,32.0,26.3,41.7
+43,Vellore,Vellore,DMK,47.2%,22.5%,59.1,16.2,21.8,2.9,SPA,37.3,🟢 SAFE,P. Karthikeyan (DMK),S.R.K. Appu (AIADMK),M.M. Vinoth Kannan,False,,32.0,26.3,41.7
+44,Anaikattu,Vellore,DMK,48.6%,22.5%,56.9,17.7,22.3,3.1,SPA,34.6,🟢 SAFE,A.P. Nandakumar (DMK),D. Velazhagan (AIADMK),R. Velmurugan,True,,32.0,26.3,41.7
+45,Kilvaithinankuppam,Vellore,ADMK,49.1%,22.5%,27.7,47.5,21.8,2.9,NDA,19.7,🟡 LIKELY,R. Rajeswari (DMK),M. Jegan Moorthy (AIADMK),E. Thenral Kumar,False,,32.0,26.3,41.7
+46,Gudiyattam,Vellore,DMK,47.8%,22.5%,59.0,16.2,21.8,2.9,SPA,37.3,🟢 SAFE,K.B. Pradap (DMDK),G. Paritha Purushothaman (AIADMK),K. Sindu,False,,32.0,26.3,41.7
+47,Vaniyambadi,Tirupathur,ADMK,46.7%,21.4%,28.1,47.7,21.1,2.9,NDA,19.6,🟡 LIKELY,Syed Farooq Basha Ssb (IUML),G. Sendhil Kumar (AIADMK),Syed Bhurhanudeen,False,,32.0,26.3,41.7
+48,Ambur,Tirupathur,DMK,51.3%,21.4%,59.3,16.6,21.1,2.9,SPA,38.2,🟢 SAFE,A.C. Vilwanathan (DMK),R. Venkatesan (AIADMK),Imthiyaz Pandarattudu Abdu,False,,32.0,26.3,41.7
+49,Jolarpet,Tirupathur,DMK,45.9%,21.4%,59.1,16.8,21.1,2.9,SPA,37.9,🟢 SAFE,Kavithadhandapani (DMK),K.C. Veeramani (AIADMK),C. Munisamy,False,,32.0,26.3,41.7
+50,Tirupattur,Tirupathur,DMK,52.4%,21.4%,59.4,16.5,21.1,2.9,SPA,38.2,🟢 SAFE,A. Nallathambi (DMK),A. Gnanasekar (AMMK),N. Thirupathi,False,,32.0,26.3,41.7
+51,Uthangarai,Krishnagiri,ADMK,53.0%,19.3%,28.3,48.8,19.9,3.0,NDA,20.4,🟢 SAFE,R. Kuppusamy (INC),T.M. Tamilselvam (AIADMK),N. Elaiyaraja,False,,32.0,26.3,41.7
+52,Bargur,Krishnagiri,DMK,49.1%,19.3%,57.6,18.9,20.3,3.1,SPA,37.3,🟢 SAFE,D. Mathiazhagan (DMK),E.C. Govindarasan (AIADMK),E. Muralidharan,True,,32.0,26.3,41.7
+53,Krishnagiri,Krishnagiri,ADMK,45.4%,19.3%,28.9,48.2,19.9,3.0,NDA,19.3,🟡 LIKELY,A. Chellakumar (INC),K. Ashokkumar (AIADMK),P. Mukundhan,False,,32.0,26.3,41.7
+54,Veppanahalli,Krishnagiri,ADMK,45.9%,19.3%,28.3,48.8,19.9,3.0,NDA,20.5,🟢 SAFE,P.S. Srinivasan (DMK),K.P. Munusamy (AIADMK),S.R. Sampangi,False,,32.0,26.3,41.7
+55,Hosur,Krishnagiri,DMK,47.7%,19.3%,59.8,17.3,19.9,3.0,SPA,39.9,🟢 SAFE,S.A. Sathya (DMK),P. Balakrishnareddy (AIADMK),S. Vendarkarasan,False,,32.0,26.3,41.7
+56,Thalli,Krishnagiri,CPI,62.8%,19.3%,59.9,17.2,19.9,3.0,SPA,40.1,🟢 SAFE,T. Ramachandran (CPI),C. Nagesh Kumar (BJP),G. Suresh,False,,32.0,26.3,41.7
+57,Palacodu,Dharmapuri,ADMK,53.6%,19.3%,28.8,49.0,19.1,3.0,NDA,20.2,🟢 SAFE,S. Dnv Senthilkumar (DMK),K.P. Anbalagan (AIADMK),R. Gopi,False,Rural seat — DMK incumbency dominant,34.0,28.0,38.0
+58,Pennagaram,Dharmapuri,PMK,50.5%,19.3%,28.7,49.1,19.1,3.0,NDA,20.4,🟢 SAFE,G.K.M. Tamilkumaran (INC),V. Selvam (PMK),S. Gajendran,False,Rural seat — DMK incumbency dominant,34.0,28.0,38.0
+59,Dharmapuri,Dharmapuri,PMK,49.0%,19.3%,29.2,48.6,19.1,3.0,NDA,19.4,🟡 LIKELY,V. Elangovan (DMDK),Sowmiya Anbumani (PMK),M. Sivan,False,Rural seat — DMK incumbency dominant,34.0,28.0,38.0
+60,Pappireddipatti,Dharmapuri,ADMK,51.8%,19.3%,28.8,49.0,19.1,3.0,NDA,20.1,🟢 SAFE,P. Palaniappan (DMK),Maragatham Vetrivel (AIADMK),S. Thilagavathi,False,Rural seat — DMK incumbency dominant,34.0,28.0,38.0
+61,Harur,Dharmapuri,ADMK,50.5%,19.3%,28.7,49.0,19.1,3.0,NDA,20.3,🟢 SAFE,A. Shanmugam (DMK),V. Sampathkumar (AIADMK),K. Rakesh,False,Rural seat — DMK incumbency dominant,34.0,28.0,38.0
+62,Chengam,Tiruvannamalai,DMK,48.7%,19.3%,59.7,17.4,19.9,3.0,SPA,39.8,🟢 SAFE,M.P. Giri (DMK),S. Velu (AIADMK),K. Bharathidhasan,False,,32.0,26.3,41.7
+63,Tiruvannamalai,Tiruvannamalai,DMK,66.7%,19.3%,57.9,18.6,20.3,3.1,SPA,37.6,🟢 SAFE,E.V. Velu (DMK),C. Elumalai (BJP),Arul Arumugam,True,,32.0,26.3,41.7
+64,Kilpennathur,Tiruvannamalai,DMK,51.3%,19.3%,59.8,17.3,19.9,3.0,SPA,39.9,🟢 SAFE,K. Pitchandi (DMK),S. Ramachandran (AIADMK),D. Raja,False,,32.0,26.3,41.7
+65,Kalasapakkam,Tiruvannamalai,DMK,47.9%,19.3%,59.8,17.3,19.9,3.0,SPA,39.9,🟢 SAFE,P.S.T. Saravanan (DMK),S.S. Agri Krishnamurthy (AIADMK),P. Elumalai,False,,32.0,26.3,41.7
+66,Polur,Tiruvannamalai,ADMK,48.7%,19.3%,28.2,48.9,19.9,3.0,NDA,20.7,🟢 SAFE,P. Saravanan (DMDK),C.R. Baskaran (PMK),R. Abishek,False,,32.0,26.3,41.7
+67,Arani,Tiruvannamalai,AIADMK,46.9%,19.3%,28.6,48.4,19.9,3.0,NDA,19.8,🟡 LIKELY,Mahalakshmi Govarthanan (DMK),L. Jayasudha (AIADMK),D. Venkatesh Kumar,False,,32.0,26.3,41.7
+68,Cheyyar,Tiruvannamalai,DMK,47.8%,19.3%,59.8,17.3,19.9,3.0,SPA,39.9,🟢 SAFE,O. Jothi (DMK),N. Mukkur Subramanian (AIADMK),K. Dusi Mohan,False,,32.0,26.3,41.7
+69,Vandavasi,Tiruvannamalai,DMK,55.4%,19.3%,59.9,17.2,19.9,3.0,SPA,40.0,🟢 SAFE,S. Ambethkumar (DMK),P. Rani (AIADMK),M. Udhayakumar,False,,32.0,26.3,41.7
+70,Gingee,Viluppuram,DMK,53.6%,21.4%,59.5,16.4,21.1,2.9,SPA,38.3,🟢 SAFE,K.S. Gingee Masthan (DMK),A. Ganeshkumar (PMK),B. Chandrasekaran,False,,32.0,26.3,41.7
+71,Mailam,Viluppuram,PMK,46.0%,21.4%,27.5,48.3,21.1,2.9,NDA,20.7,🟢 SAFE,L. Venkatesan (DMDK),C.Ve. Shanmugam (AIADMK),A. Vijay Niranjan,False,,32.0,26.3,41.7
+72,Tindivanam,Viluppuram,ADMK,48.2%,21.4%,27.9,47.9,21.1,2.9,NDA,20.1,🟢 SAFE,Vanni Arasu (VCK),P. Arjunan (AIADMK),S. Sakthivel,False,,32.0,26.3,41.7
+73,Vanur,Viluppuram,ADMK,51.0%,21.4%,27.9,48.0,21.1,2.9,NDA,20.1,🟢 SAFE,D. Gowtham (DMK),P. Murugan (AIADMK),P. Suresh,False,,32.0,26.3,41.7
+74,Viluppuram,Viluppuram,DMK,50.2%,21.4%,59.1,16.8,21.1,2.9,SPA,37.9,🟢 SAFE,R. Lakshmanan (DMK),Vijayasureshbabu (AIADMK),N. Mohanraj,False,,32.0,26.3,41.7
+75,Vikravandi,Viluppuram,DMK,63.2%,21.4%,59.4,16.4,21.1,2.9,SPA,38.3,🟢 SAFE,A. Anniyur Siva Sivashanmugam (DMK),C. Sivakumar (PMK),A. Vijai Vadivel,False,,32.0,26.3,41.7
+76,Tirukkoyilur,Viluppuram,DMK,57.0%,21.4%,59.4,16.5,21.1,2.9,SPA,38.2,🟢 SAFE,Pon Gauthamsigamani (DMK),S. Palanisamy (AIADMK),R. Vijay Baranibalaaji,False,,32.0,26.3,41.7
+77,Ulundurpettai,Kallakurichi,DMK,47.6%,18.2%,58.0,19.2,19.7,3.1,SPA,38.3,🟢 SAFE,G.R. Vasanthavel (DMK),R. Kumaraguru (AIADMK),M. Sudhakar,True,,32.0,26.3,41.7
+78,Rishivandiyam,Kallakurichi,DMK,53.6%,18.2%,60.2,17.5,19.3,3.0,SPA,41.0,🟢 SAFE,K. Karthikeyan (DMK),P. Chezhiyan (PMK),G. Ashok Kumar,False,,32.0,26.3,41.7
+79,Sankarapuram,Kallakurichi,DMK,56.4%,18.2%,60.1,17.6,19.3,3.0,SPA,40.9,🟢 SAFE,T. Udhayasuriyan (DMK),R. Rakesh (AIADMK),A. Jagadesan,False,,32.0,26.3,41.7
+80,Kallakurichi,Kallakurichi,ADMK,49.3%,18.2%,28.8,48.8,19.3,3.0,NDA,20.0,🟡 LIKELY,K. Malathi (VCK),S. Rajeevgandhi (AIADMK),Arul Vignesh,False,,32.0,26.3,41.7
+81,Gangavalli,Salem,nan,nan%,23.6%,27.8,15.8,23.5,3.1,SPA,4.3,🔴 TOSS-UP,K. Chinnadurai (DMK),A. Nallathambi (AIADMK),V. Sujatha,False,,32.8,24.4,42.7
+82,Attur,Salem,nan,nan%,23.6%,27.8,15.8,23.5,3.1,SPA,4.3,🔴 TOSS-UP,S.K. Arthanari (INC),A.P. Jayasankaran (AIADMK),R. Selvabharathi,False,,32.8,24.4,42.7
+83,Yercaud,Salem,nan,nan%,23.6%,27.8,15.8,23.5,3.1,SPA,4.3,🔴 TOSS-UP,T.M. Revathi (DMK),P. Usharani (AIADMK),J. Lakshmi Janarthanan,False,,32.8,24.4,42.7
+84,Omalur,Salem,nan,nan%,23.6%,27.8,15.8,23.5,3.1,SPA,4.3,🔴 TOSS-UP,A.R. Elangovan (DMDK),R. Mani (AIADMK),R.V. Adhiyamaan,False,,32.8,24.4,42.7
+85,Mettur,Salem,nan,nan%,23.6%,27.8,15.8,23.5,3.1,SPA,4.3,🔴 TOSS-UP,M. Midhun Chakravarthy (DMK),G. Venkatachalam (AIADMK),K. Selvam,False,,32.8,24.4,42.7
+86,Edappadi,Salem,nan,nan%,23.6%,27.8,15.8,23.5,3.1,SPA,4.3,🔴 TOSS-UP,C. Kasi (DMK),K. Edappadi Palaniswami (AIADMK),N/A,False,,32.8,24.4,42.7
+87,Sankari,Salem,nan,nan%,23.6%,27.8,15.8,23.5,3.1,SPA,4.3,🔴 TOSS-UP,M. Manikandan (DMK),S. Vetrivel (AIADMK),K. Senthilkumar,False,,32.8,24.4,42.7
+88,Salem (West),Salem,nan,nan%,23.6%,27.8,15.8,23.5,3.1,SPA,4.3,🔴 TOSS-UP,R. Alagaapuram Mohanraj (DMDK),M. Karthe (PMK),S. Lakshmanan,False,,32.8,24.4,42.7
+89,Salem (North),Salem,DMK,46.5%,23.6%,57.1,16.7,23.2,3.1,SPA,33.9,🟢 SAFE,R. Rajendran (DMK),S. Sadhasivam (PMK),K. Sivakumar,True,,32.8,24.4,42.7
+90,Salem (South),Salem,nan,nan%,23.6%,27.8,15.8,23.5,3.1,SPA,4.3,🔴 TOSS-UP,M. Loganathan (DMK),J. Vinoth (AIADMK),A. Vijay Tamilan Parthiban,False,,32.8,24.4,42.7
+91,Veerapandi,Salem,nan,nan%,23.6%,27.8,15.8,23.5,3.1,SPA,4.3,🔴 TOSS-UP,A.K. Tharun (DMK),S. Sri Balaji Sugumar (AIADMK),M.S. Palanivel,False,,32.8,24.4,42.7
+92,Rasipuram,Namakkal,DMK,46.6%,19.3%,60.0,17.7,19.3,3.0,SPA,40.7,🟢 SAFE,M.Dr. Mathiventhan (DMK),S.D. Premkumar (BJP),D. Logesh Tamilselvan,False,Rural seat — DMK incumbency dominant,33.0,28.4,38.6
+93,Senthamangalam,Namakkal,DMK,45.5%,19.3%,60.0,17.7,19.3,3.0,SPA,40.8,🟢 SAFE,P. Poomalar (DMK),C. Chandrasekaran (AIADMK),P. Chandrasekar,False,Rural seat — DMK incumbency dominant,33.0,28.4,38.6
+94,Namakkal,Namakkal,DMK,51.8%,19.3%,60.0,17.8,19.3,3.0,SPA,40.7,🟢 SAFE,P. Rani (DMK),P.S. Sridevi Mohan (AIADMK),C.S. Dilip,False,Rural seat — DMK incumbency dominant,33.0,28.4,38.6
+95,Paramathi-Velur,Namakkal,ADMK,47.1%,19.3%,28.6,49.0,19.3,3.0,NDA,20.4,🟢 SAFE,K.S. Moorthiy (DMK),S. Sekar (AIADMK),A. Nandakumar,False,Rural seat — DMK incumbency dominant,33.0,28.4,38.6
+96,Tiruchengodu,Namakkal,KMDK,44.6%,19.3%,38.5,37.1,20.0,3.1,SPA,1.4,🔴 TOSS-UP,E.R. Eswaran (DMK),R. Srmt Sekar Chandrasekar (A) (AIADMK),K.G. Arunraj,False,Rural seat — DMK incumbency dominant,33.0,28.4,38.6
+97,Kumarapalayam,Namakkal,ADMK,49.9%,19.3%,28.8,48.9,19.3,3.0,NDA,20.1,🟢 SAFE,S. Balu (DMK),P. Thangamani (AIADMK),C. Vijayalakshmi,False,Rural seat — DMK incumbency dominant,33.0,28.4,38.6
+98,Erode (East),Erode,nan,nan%,23.6%,27.7,16.2,23.3,3.1,SPA,4.4,🔴 TOSS-UP,Gopinath Palaniyappan (INC),R. Manoharan (AIADMK),M. Vijay Balaji,False,,32.0,26.3,41.7
+99,Erode (West),Erode,nan,nan%,23.6%,27.7,16.2,23.3,3.1,SPA,4.4,🔴 TOSS-UP,S. Muthusamy (DMK),M. Yuvaraja (BJP),K.K. Ananth Moghan,False,,32.0,26.3,41.7
+100,Modakkurichi,Erode,nan,nan%,23.6%,27.7,16.2,23.3,3.1,SPA,4.4,🔴 TOSS-UP,S. Senthilnathan (DMK),S. Kirthika (BJP),D. Shanmugan,False,,32.0,26.3,41.7
+101,Dharapuram,Tiruppur,DMK,46.9%,23.6%,58.8,15.8,22.4,2.9,SPA,36.5,🟢 SAFE,T. Indirani (DMK),P. Sathyabama (AIADMK),Gowri Chitra,False,,32.0,26.3,41.7
+102,Kangayam,Tiruppur,DMK,47.4%,23.6%,56.8,17.1,22.9,3.1,SPA,33.9,🟢 SAFE,M.P. Saminathan (DMK),Nsn Nataraj (AIADMK),Mani Gounder,True,,32.0,26.3,41.7
+103,Perundurai,Erode,ADMK,44.8%,23.6%,27.3,47.3,22.4,2.9,NDA,20.1,🟢 SAFE,N.D. Thoppu Venkatachalam ((a)) Venkatachalam (DMK),S. Jayakumar (AIADMK),V.P. Arunachalam,False,,32.0,26.3,41.7
+104,Bhavani,Erode,nan,nan%,23.6%,27.7,16.2,23.3,3.1,SPA,4.4,🔴 TOSS-UP,K.A. Chandrasekar (DMK),K.C. Karuppanan (AIADMK),Balakrishnan,False,,32.0,26.3,41.7
+105,Anthiyur,Erode,nan,nan%,23.6%,27.7,16.2,23.3,3.1,SPA,4.4,🔴 TOSS-UP,M. Sivabalan (DMK),P. Haribaskar (AIADMK),M. Vijay Venkatesh,False,,32.0,26.3,41.7
+106,Gobichettipalayam,Erode,nan,nan%,23.6%,27.7,16.2,23.3,3.1,SPA,4.4,🔴 TOSS-UP,N. Nallasivam (DMK),V.B. Prabhu (AIADMK),K.A. Sengottaiyan,False,,32.0,26.3,41.7
+107,Bhavanisagar,Erode,nan,nan%,23.6%,27.7,16.2,23.3,3.1,SPA,4.4,🔴 TOSS-UP,P.L. Sundaram (CPI),A. Bannari (AIADMK),V.P. Tamilselvi,False,,32.0,26.3,41.7
+108,Udhagamandalam,The Nilgiris,INC,46.9%,19.3%,59.9,17.3,19.9,3.0,SPA,40.0,🟢 SAFE,B. Ramachandran (INC),M. Bhojarajan (BJP),R. Ibrahim,False,,32.0,26.3,41.7
+109,Gudalur,The Nilgiris,ADMK,47.0%,19.3%,28.4,48.6,19.9,3.0,NDA,20.2,🟢 SAFE,M. Dhravidamani (DMK),Pon Jayaseelan (AIADMK),A. Deepak Sai Kishore,False,,32.0,26.3,41.7
+110,Coonoor,The Nilgiris,DMK,45.9%,19.3%,59.6,17.5,19.9,3.0,SPA,39.7,🟢 SAFE,M. Raju (DMK),A. Ramu (AIADMK),C. Thangaraju,False,,32.0,26.3,41.7
+111,Mettuppalayam,Coimbatore,ADMK,46.8%,26.8%,26.7,45.0,25.2,2.9,NDA,18.2,🟡 LIKELY,Kavitha Kalyanasundaram (DMK),O.K. Chinnaraj (AIADMK),Sunilanand,False,,31.3,22.1,46.6
+112,Avanashi,Tiruppur,ADMK,55.8%,23.6%,27.1,47.5,22.4,2.9,NDA,20.4,🟢 SAFE,V. Gokilamani (DMK),L. Murugan (BJP),S. Kamali,False,,32.0,26.3,41.7
+113,Tiruppur (North),Tiruppur,ADMK,48.1%,23.6%,27.5,47.1,22.4,2.9,NDA,19.5,🟡 LIKELY,M.M. Ravi (a) Subramanian (CPI),M.S.M. Anandan (AIADMK),V. Sathyabama,False,,32.0,26.3,41.7
+114,Tiruppur (South),Tiruppur,DMK,43.6%,23.6%,58.6,16.0,22.4,2.9,SPA,36.2,🟢 SAFE,N. Dineshkumar (DMK),S. Thangaraj (BJP),S. Balamurugan,False,,32.0,26.3,41.7
+115,Palladam,Tiruppur,ADMK,48.9%,23.6%,27.3,47.3,22.4,2.9,NDA,19.9,🟡 LIKELY,K. Selvaraj (DMK),K.P. Paramasivam (AIADMK),K. Ramkumar,True,,32.0,26.3,41.7
+116,Sulur,Coimbatore,ADMK,49.2%,26.8%,26.6,45.1,25.2,2.9,NDA,18.5,🟡 LIKELY,Thalapathy Murugesan (DMK),V.P. Kandasamy (AIADMK),Nm. Sukumar,False,,31.3,22.1,46.6
+117,Kavundampalayam,Coimbatore,ADMK,44.2%,26.8%,26.6,45.1,25.2,2.9,NDA,18.5,🟡 LIKELY,K.P. Surya Prakash (INC),Arunkumar Prg (AIADMK),Kanimozhi Santhosh,False,,31.3,22.1,46.6
+118,Coimbatore (North),Coimbatore,ADMK,40.2%,26.8%,26.3,45.1,25.2,2.9,NDA,18.8,🟡 LIKELY,B.E. Durai Senthamil Selvan (DMK),Vanathi Srinivasan (BJP),V. Sampathkumar,False,,31.3,22.1,46.6
+119,Thondamuthur,Coimbatore,ADMK,53.9%,26.8%,26.7,45.1,25.2,2.9,NDA,18.4,🟡 LIKELY,N.R. Karthikeyan (DMK),S.P. Velumani (AIADMK),K.P.R. Sathish Raju (a) Sathish,False,,31.3,22.1,46.6
+120,Coimbatore (South),Coimbatore,BJP,34.4%,26.8%,26.4,45.1,25.2,2.9,NDA,18.7,🟡 LIKELY,V. Senthilbalaji (DMK),K. Amman Arjunan (AIADMK),V. Senthilkumar,False,,31.3,22.1,46.6
+121,Singanallur,Coimbatore,ADMK,40.2%,26.8%,26.6,44.7,25.2,2.9,NDA,18.1,🟡 LIKELY,V. Srinidhi (INC),K.R. Jayaram (AIADMK),K.S. Sri Giri Prasath,False,,31.3,22.1,46.6
+122,Kinathukadavu,Coimbatore,ADMK,44.1%,26.8%,26.6,45.1,25.2,2.9,NDA,18.4,🟡 LIKELY,K.V.K.S. Sabari Karthikeyan (DMK),S. Damodaran (AIADMK),K. Vignesh,False,,31.3,22.1,46.6
+123,Pollachi,Coimbatore,ADMK,45.8%,26.8%,26.6,45.1,25.2,2.9,NDA,18.5,🟡 LIKELY,K. Nithyanandhan (DMK),V. Pollachi Jayaraman (AIADMK),G. Ramanathan,False,,31.3,22.1,46.6
+124,Valparai,Coimbatore,ADMK,49.3%,26.8%,26.7,45.0,25.2,2.9,NDA,18.3,🟡 LIKELY,A. Kutty (a) Sudhakar (DMK),D. Lekshmana Singh (AIADMK),A. Sridharan,False,,31.3,22.1,46.6
+125,Udumalaipettai,Tiruppur,ADMK,50.2%,23.6%,27.2,47.3,22.4,2.9,NDA,20.1,🟢 SAFE,M. Jayakumar (DMK),K. Radhakrishnan (AIADMK),K. Sankar,False,,32.0,26.3,41.7
+126,Madathukulam,Tiruppur,ADMK,46.4%,23.6%,28.0,46.5,22.4,2.9,NDA,18.5,🟡 LIKELY,R. Jayaramakrishnan (DMK),C. Shanmugavelu (AMMK),R. Thirumalai,False,,32.0,26.3,41.7
+127,Palani,Dindigul,nan,nan%,20.4%,28.5,17.4,21.3,3.1,SPA,7.2,🔴 TOSS-UP,N. Pandi (CPI(M)),K. Ravimanoharan (AIADMK),M. Praveen Kumar,False,,32.0,26.3,41.7
+128,Oddanchatram,Dindigul,nan,nan%,20.4%,28.5,17.4,21.3,3.1,SPA,7.2,🔴 TOSS-UP,R. Sakkarapani (DMK),S. Vidiyal Sekar (BJP),S. Mohan,True,,32.0,26.3,41.7
+129,Athoor,Dindigul,nan,nan%,20.4%,28.5,17.4,21.3,3.1,SPA,7.2,🔴 TOSS-UP,I. Periasamy (DMK),A. Viswanathan (AIADMK),N. Kalaiselvi,False,,32.0,26.3,41.7
+130,Nilakkottai,Dindigul,nan,nan%,20.4%,28.5,17.4,21.3,3.1,SPA,7.2,🔴 TOSS-UP,S. Nagajothi (DMK),S. Thenmozhi (AIADMK),R. Ayyanar,False,,32.0,26.3,41.7
+131,Natham,Dindigul,nan,nan%,20.4%,28.5,17.4,21.3,3.1,SPA,7.2,🔴 TOSS-UP,K. Selvakumar (DMK),R. Natham Viswanathan (AIADMK),L.N. Ramesh,False,,32.0,26.3,41.7
+132,Dindigul,Dindigul,nan,nan%,20.4%,28.5,17.4,21.3,3.1,SPA,7.2,🔴 TOSS-UP,I.P. Senthilkumar (DMK),C. Sreenivasan (AIADMK),G. Nazeer Raja,False,,32.0,26.3,41.7
+133,Vedasandur,Dindigul,nan,nan%,20.4%,28.5,17.4,21.3,3.1,SPA,7.2,🔴 TOSS-UP,T. Saminathan (DMK),V.P.B. Paramasivam (AIADMK),N. Nakajothi,False,,32.0,26.3,41.7
+134,Aravakurichi,Karur,DMK,53.0%,19.3%,59.9,17.2,19.9,3.0,SPA,40.0,🟢 SAFE,R. Elango (DMK),K. Selvakumar (AIADMK),P. Karthikeyan,False,,32.0,26.3,41.7
+135,Karur,Karur,DMK,49.3%,19.3%,59.7,17.4,19.9,3.0,SPA,39.8,🟢 SAFE,M. Aasee Thiagarajan (DMK),M.R. Vijayabhaskar (AIADMK),V.P. Mathiyalagan,False,,32.0,26.3,41.7
+136,Krishnarayapuram,Karur,DMK,53.7%,19.3%,59.9,17.2,19.9,3.0,SPA,40.0,🟢 SAFE,C.K. Raja (DMK),S. Dhivya (AIADMK),M. Sathya,False,,32.0,26.3,41.7
+137,Kulithalai,Karur,DMK,51.4%,19.3%,59.8,17.3,19.9,3.0,SPA,39.9,🟢 SAFE,A. Suriyanur Chandran (DMK),S. Karunakaran (AIADMK),G. Balasubramani,False,,32.0,26.3,41.7
+138,Manapparai,Tiruchirappalli,MMK,44.4%,24.6%,58.4,15.1,23.4,2.9,SPA,35.0,🟢 SAFE,P. Abdul Samed (DMK),Pl. Vijayakumar (AIADMK),R. Kathiravan,False,,32.2,23.9,43.9
+139,Srirangam,Tiruchirappalli,DMK,47.9%,24.6%,58.6,15.0,23.4,2.9,SPA,35.1,🟢 SAFE,S. Durairaj (DMK),R. Manoharan (AIADMK),Ramesh,False,,32.2,23.9,43.9
+140,Tiruchirappalli (West),Tiruchirappalli,DMK,65.3%,24.6%,56.8,16.1,24.0,3.1,SPA,32.8,🟢 SAFE,K.N. Nehru (DMK),M. Rajasekaran (AMMK),G. Ramamoorthi,True,,32.2,23.9,43.9
+141,Tiruchirappalli (East),Tiruchirappalli,DMK,54.6%,24.6%,58.4,15.2,23.4,2.9,SPA,34.9,🟢 SAFE,S. Inigo Irudayaraj (DMK),G. Rajasekaran (AIADMK),C. Joseph Vijay,False,,32.2,23.9,43.9
+142,Thiruverumbur,Tiruchirappalli,DMK,53.5%,24.6%,58.7,14.9,23.4,2.9,SPA,35.3,🟢 SAFE,Anbil Mahesh Poyyamozhi (DMK),P. Kumar (AIADMK),S. Vijayakumar Navalpattu Viji,False,,32.2,23.9,43.9
+143,Lalgudi,Tiruchirappalli,DMK,48.9%,24.6%,58.5,15.1,23.4,2.9,SPA,35.0,🟢 SAFE,T. Parivallal (DMK),Leemarose Martin (AIADMK),Ku.Pa. Krishnan,False,,32.2,23.9,43.9
+144,Manachanallur,Tiruchirappalli,DMK,59.5%,24.6%,58.6,15.0,23.4,2.9,SPA,35.1,🟢 SAFE,S. Kathiravan (DMK),R.V. Bharathan (AIADMK),V. Saravanan,False,,32.2,23.9,43.9
+145,Musiri,Tiruchirappalli,DMK,50.4%,24.6%,58.4,15.2,23.4,2.9,SPA,34.9,🟢 SAFE,N.S. Karunairaaja (DMK),N. Yoganathan (AIADMK),M. Vignesh,False,,32.2,23.9,43.9
+146,Thuraiyur,Tiruchirappalli,DMK,50.4%,24.6%,58.5,15.1,23.4,2.9,SPA,35.0,🟢 SAFE,M. Lenin Prasath (INC),E. Saroja (AIADMK),M. Ravisankar,False,,32.2,23.9,43.9
+147,Perambalur,Perambalur,DMK,51.3%,17.1%,60.6,18.7,17.7,3.0,SPA,41.9,🟢 SAFE,S.T. Jayalakshmi (DMK),R. Thamizhselvan (AIADMK),K. Sivakumar,False,Rural seat — DMK incumbency dominant,33.7,29.1,37.3
+148,Kunnam,Perambalur,DMK,47.4%,17.1%,60.6,18.6,17.7,3.0,SPA,42.0,🟢 SAFE,S.S. Sivasankar (DMK),A. Saranya (AIADMK),Revathi Muthamilselvan,False,Rural seat — DMK incumbency dominant,33.7,29.1,37.3
+149,Ariyalur,Ariyalur,MDMK,46.5%,17.1%,60.7,18.6,17.7,3.0,SPA,42.1,🟢 SAFE,Latha Balu (DMK),S. Rajendran (AIADMK),M. Sivakumar,False,Rural seat — DMK incumbency dominant,33.7,29.1,37.3
+150,Jayankondam,Ariyalur,DMK,46.0%,17.1%,60.2,19.0,17.7,3.0,SPA,41.3,🟢 SAFE,Ka.So.Ka. Kannan (DMK),G. Vaithilingam (PMK),G. Kavitha Rajendran,False,Rural seat — DMK incumbency dominant,33.7,29.1,37.3
+151,Tittakudi,Cuddalore,DMK,50.1%,20.4%,59.0,17.3,20.6,2.9,SPA,38.4,🟢 SAFE,C.V. Ganesan (DMK),N. Murugumaran (AIADMK),A. Rajasekar,False,,32.4,25.4,42.2
+152,Vriddhachalam,Cuddalore,INC,39.2%,20.4%,59.5,16.8,20.6,2.9,SPA,38.9,🟢 SAFE,Premallatha Vijayakant (DMDK),P. Tamizharasi (PMK),S. Vijay,False,,32.4,25.4,42.2
+153,Neyveli,Cuddalore,DMK,45.8%,20.4%,59.6,16.8,20.6,2.9,SPA,39.0,🟢 SAFE,Saba Rajendran (DMK),R. Rajendran (AIADMK),K. Anand,False,,32.4,25.4,42.2
+154,Panruti,Cuddalore,DMK,47.6%,20.4%,59.6,16.8,20.6,2.9,SPA,39.0,🟢 SAFE,A.R. Abdur Rahman (VCK),K. Mohan (AIADMK),M. Manikandan,False,,32.4,25.4,42.2
+155,Cuddalore,Cuddalore,DMK,46.5%,20.4%,57.7,18.1,21.1,3.1,SPA,36.5,🟢 SAFE,A.S. Chandarasekaran (INC),M.C. Sampath (AIADMK),B. Rajkumar,True,,32.4,25.4,42.2
+156,Kurinjipadi,Cuddalore,DMK,51.4%,20.4%,59.6,16.7,20.6,2.9,SPA,39.0,🟢 SAFE,M.R.K. Panneerselvam (DMK),A. Bhuvanenthiran (AIADMK),D. Rajkumar,False,,32.4,25.4,42.2
+157,Bhuvanagiri,Cuddalore,ADMK,48.9%,20.4%,28.1,48.3,20.6,2.9,NDA,20.2,🟢 SAFE,K. Saravanan Durai (DMK),A. Arunmozhithevan (AIADMK),T. Mahalingam,False,,32.4,25.4,42.2
+158,Chidambaram,Cuddalore,ADMK,50.5%,20.4%,28.1,48.2,20.6,2.9,NDA,20.1,🟢 SAFE,M. Thamimun Ansari (DMK),K.A. Pandian (AIADMK),Nedunchezhiyan,False,,32.4,25.4,42.2
+159,Kattumannarkoil,Cuddalore,VCK,49.2%,20.4%,59.5,16.9,20.6,2.9,SPA,38.9,🟢 SAFE,L.E. Jothimani (VCK),A. Sozhan (PMK),S. Seenuvasan,False,,32.4,25.4,42.2
+160,Sirkazhi,Mayiladuthurai,DMK,49.4%,18.2%,60.1,17.6,19.4,3.0,SPA,40.7,🟢 SAFE,R. Senthilselvan (DMK),M. Sakthi (AIADMK),S. Gopinath,False,,32.4,25.4,42.2
+161,Mayiladuthurai,Mayiladuthurai,INC,42.2%,18.2%,59.9,17.7,19.4,3.0,SPA,40.5,🟢 SAFE,Y.N. Jamal Mohamed Younoos (INC),A. Palanisamy (PMK),S.S. Haroon Rasheed,False,,32.4,25.4,42.2
+162,Poompuhar,Mayiladuthurai,DMK,46.4%,18.2%,60.3,17.3,19.4,3.0,SPA,40.9,🟢 SAFE,M. Nivedha Murugan (DMK),S. Pavunraj (AIADMK),J. Vijayalaiyan,False,,32.4,25.4,42.2
+163,Nagapattinam,Nagapattinam,VCK,46.5%,19.3%,59.6,16.6,20.8,3.0,SPA,38.8,🟢 SAFE,M.H. Jawahirullah (DMK),Thanka Kathiravan (AIADMK),M. Sugumar,False,TVK manifesto strongly resonates (urban/coastal),30.9,22.9,46.2
+164,Kilvelur,Nagapattinam,CPI,47.9%,19.3%,59.6,16.6,20.8,3.0,SPA,38.8,🟢 SAFE,T. Latha (CPI(M)),S. Vadivel Ravanan (PMK),P. Senthil Pandian,False,TVK manifesto strongly resonates (urban/coastal),30.9,22.9,46.2
+165,Vedaranyam,Nagapattinam,ADMK,50.0%,19.3%,27.8,48.3,20.8,3.0,NDA,20.5,🟢 SAFE,M. Pugazhendi (DMK),O.S. Manian (AIADMK),A. Kingsly Gerald,False,,30.9,22.9,46.2
+166,Thiruthuraipoondi,Thiruvarur,CPI,52.6%,18.2%,60.2,17.4,19.4,3.0,SPA,40.9,🟢 SAFE,K. Marimuthu (CPI),U. Balathandayutham (AIADMK),S. Pandiyan,False,,32.4,25.4,42.2
+167,Mannargudi,Thiruvarur,DMK,45.3%,18.2%,60.3,17.4,19.4,3.0,SPA,40.9,🟢 SAFE,T.R.B. Rajaa (DMK),S. Kamaraj (AMMK),U. Rajarajan,False,,32.4,25.4,42.2
+168,Thiruvarur,Thiruvarur,DMK,52.3%,18.2%,60.1,17.5,19.4,3.0,SPA,40.8,🟢 SAFE,K. Kalaivanan Poondi (DMK),Chandrasekaran Govi (BJP),V. Veeramani,False,,32.4,25.4,42.2
+169,Nannilam,Thiruvarur,ADMK,47.0%,18.2%,28.9,48.7,19.4,3.0,NDA,19.8,🟡 LIKELY,Mohamed Mubarak (DMK),R. Kamaraj (AIADMK),S. Prabhakaran,False,,32.4,25.4,42.2
+170,Thiruvidaimarudur,Thanjavur,nan,nan%,20.4%,28.4,17.1,21.6,3.1,SPA,6.8,🔴 TOSS-UP,Govi Chezhiaan (DMK),Elamathi Subramanian (AIADMK),S. Prabakaran,True,,31.8,24.9,43.3
+171,Kumbakonam,Thanjavur,nan,nan%,20.4%,28.4,17.1,21.6,3.1,SPA,6.8,🔴 TOSS-UP,G. Anbalagan (DMK),R. Ashokkumar (BJP),Vinoth,False,,31.8,24.9,43.3
+172,Papanasam,Thanjavur,nan,nan%,20.4%,28.4,17.1,21.6,3.1,SPA,6.8,🔴 TOSS-UP,A.M. Shahjahan (IUML),Dorai Shanmuga Prabu (AIADMK),Azarudeen Uduman Ali,False,,31.8,24.9,43.3
+173,Thiruvaiyaru,Thanjavur,nan,nan%,20.4%,28.4,17.1,21.6,3.1,SPA,6.8,🔴 TOSS-UP,Durai Chandrasekaran (DMK),Velu Karthikeyan (AMMK),Mathi Manikandan,False,,31.8,24.9,43.3
+174,Thanjavur,Thanjavur,nan,nan%,20.4%,28.4,17.1,21.6,3.1,SPA,6.8,🔴 TOSS-UP,Shan Ramanathan (DMK),Karuppu Muruganantham (BJP),R. Vijaysaravanan,False,,31.8,24.9,43.3
+175,Orathanadu,Thanjavur,nan,nan%,20.4%,28.4,17.1,21.6,3.1,SPA,6.8,🔴 TOSS-UP,R. Vaithilingam (DMK),M. Sekar (AIADMK),K. Arvind,False,,31.8,24.9,43.3
+176,Pattukkottai,Thanjavur,nan,nan%,20.4%,28.4,17.1,21.6,3.1,SPA,6.8,🔴 TOSS-UP,K. Annadurai (DMK),C.V. Sekar (AIADMK),C. Mathan,False,,31.8,24.9,43.3
+177,Peravurani,Thanjavur,nan,nan%,20.4%,28.4,17.1,21.6,3.1,SPA,6.8,🔴 TOSS-UP,N. Ashokkumar (DMK),Govi Elango (AIADMK),D. Chandrakandeeban,False,,31.8,24.9,43.3
+178,Gandarvakkottai,Pudukkottai,CPI(M),44.7%,17.6%,60.0,18.1,18.9,3.0,SPA,41.1,🟢 SAFE,M. Chinnadurai (CPI(M)),C. Uthayakumar (BJP),N. Subramanian,False,,32.0,26.3,41.7
+179,Viralimalai,Pudukkottai,ADMK,52.9%,17.6%,28.7,49.4,18.9,3.0,NDA,20.7,🟢 SAFE,K.K. Chellapandiyan (DMK),C. Vijayabaskar (AIADMK),P. Murugesan,False,,32.0,26.3,41.7
+180,Pudukkottai,Pudukkottai,DMK,47.7%,17.6%,60.2,17.9,18.9,3.0,SPA,41.4,🟢 SAFE,V. Muthuraja (DMK),N. Ramachandran (BJP),K.M. Shariff,False,,32.0,26.3,41.7
+181,Thirumayam,Pudukkottai,DMK,41.1%,17.6%,60.2,17.9,18.9,3.0,SPA,41.3,🟢 SAFE,S. Regupathy (DMK),Pk. Vairamuthu (AIADMK),C. Chinthamani,False,,32.0,26.3,41.7
+182,Alangudi,Pudukkottai,DMK,51.2%,17.6%,60.2,17.9,18.9,3.0,SPA,41.3,🟢 SAFE,V. Siva Meyyanathan (DMK),Dhana Vimal (AIADMK),Kandasamy,False,,32.0,26.3,41.7
+183,Aranthangi,Pudukkottai,INC,48.9%,17.6%,60.0,18.1,18.9,3.0,SPA,41.1,🟢 SAFE,T. Ramachandran (INC),Kavitha Srikanth (BJP),J. Mohamed Farvas,False,,32.0,26.3,41.7
+184,Karaikudi,Sivaganga,INC,35.8%,17.6%,59.8,18.2,18.9,3.0,SPA,40.9,🟢 SAFE,S. Mangudi (INC),V. Dherpoki Pandi (AMMK),Tk. Prabhu,False,,32.0,26.3,41.7
+185,Tiruppattur,Sivaganga,DMK,49.4%,17.6%,58.3,19.3,19.3,3.1,SPA,39.0,🟢 SAFE,Kr. Periakaruppan (DMK),K.C. Thirumaran (BJP),R. Seenivasa Sethupathy,True,,32.0,26.3,41.7
+186,Sivaganga,Sivaganga,ADMK,40.7%,17.6%,28.8,49.0,18.9,3.0,NDA,20.2,🟢 SAFE,S. Karunaas (DMK),Pr. Senthilnathan (AIADMK),A. Kulanthai Rani,False,,32.0,26.3,41.7
+187,Manamadurai,Sivaganga,DMK,43.9%,17.6%,60.0,18.1,18.9,3.0,SPA,41.1,🟢 SAFE,A. Tamilarasi (DMK),V. Balaganapathy (BJP),D. Elangovan,False,,32.0,26.3,41.7
+188,Melur,Madurai,ADMK,45.8%,25.7%,26.9,45.6,24.3,2.9,NDA,18.7,🟡 LIKELY,P. Viswanathan (INC),P. Periyapullan Selvam (AIADMK),A. Maduraiveeran,False,,31.8,22.9,45.3
+189,Madurai East,Madurai,DMK,51.6%,25.7%,58.2,14.4,24.3,2.9,SPA,33.9,🟢 SAFE,P. Moorthy (DMK),K. Mahendran (AIADMK),S. Karthikeyan,False,TVK manifesto strongly resonates (urban/coastal),31.8,22.9,45.3
+190,Sholavandan,Madurai,DMK,48.0%,25.7%,58.2,14.5,24.3,2.9,SPA,33.8,🟢 SAFE,A. Venkatesan (DMK),K. Manickam (AIADMK),M.V. Karuppaiah,False,TVK manifesto strongly resonates (urban/coastal),31.8,22.9,45.3
+191,Madurai North,Madurai,DMK,45.6%,25.7%,58.3,14.4,24.3,2.9,SPA,33.9,🟢 SAFE,G. Thalapathi (DMK),P. Saravanan (AIADMK),A. Kallanai,False,TVK manifesto strongly resonates (urban/coastal),31.8,22.9,45.3
+192,Madurai South,Madurai,MDMK,42.5%,25.7%,57.9,14.7,24.3,2.9,SPA,33.6,🟢 SAFE,M. Boominathan (DMK),Raama Sreenivasan (BJP),M.M. Gopison,False,TVK manifesto strongly resonates (urban/coastal),31.8,22.9,45.3
+193,Madurai Central,Madurai,DMK,49.5%,25.7%,58.3,14.3,24.3,2.9,SPA,34.0,🟢 SAFE,Palanivel Thiaga Rajan (DMK),C. Sundar (AIADMK),Madhar Badhurudeen,False,TVK manifesto strongly resonates (urban/coastal),31.8,22.9,45.3
+194,Madurai West,Madurai,ADMK,41.6%,25.7%,26.9,45.2,24.3,2.9,NDA,18.4,🟡 LIKELY,R. Balaji (DMK),K. Sellur Raju (AIADMK),Sr. Thangapandi,False,,31.8,22.9,45.3
+195,Thiruparankundram,Madurai,ADMK,44.0%,25.7%,26.9,45.7,24.3,2.9,NDA,18.8,🟡 LIKELY,Kiruthiga Thangapandi (DMK),V.V. Rajanchellappa (AIADMK),R. Nirmalkumar,False,,31.8,22.9,45.3
+196,Thirumangalam,Madurai,ADMK,45.5%,25.7%,27.4,45.2,24.3,2.9,NDA,17.7,🟡 LIKELY,M. Manimaran (DMK),R.B. Udhayakumar (AIADMK),N. Sathishkumar,False,,31.8,22.9,45.3
+197,Usilampatti,Madurai,ADMK,33.5%,25.7%,26.4,46.0,24.3,2.9,NDA,19.7,🟡 LIKELY,T. Saravanakumar (INC),I. Mahendran (AIADMK),M. Vijay,False,,31.8,22.9,45.3
+198,Andipatti,Theni,DMK,44.9%,18.2%,58.0,19.2,19.7,3.1,SPA,38.3,🟢 SAFE,A. Maharajan (DMK),A. Logirajan (AIADMK),V. Pandi,True,,32.0,26.3,41.7
+199,Periyakulam,Theni,DMK,45.7%,18.2%,60.2,17.5,19.3,3.0,SPA,40.9,🟢 SAFE,P. Sakthivel (VCK),K. Kathirkamu (AMMK),G. Sabari Iyngaran,False,,32.0,26.3,41.7
+200,Bodinayakanur,Theni,ADMK,46.6%,18.2%,28.9,48.7,19.3,3.0,NDA,19.8,🟡 LIKELY,O. Panneerselvam (DMK),V.T. Narayanasamy (AIADMK),S. Prakash,False,,32.0,26.3,41.7
+201,Cumbum,Theni,DMK,51.8%,18.2%,60.0,17.7,19.3,3.0,SPA,40.8,🟢 SAFE,N. Eramakrishnan (DMK),S.T.K. Jakkaiyan (AIADMK),Jeganathmishra Pla,False,,32.0,26.3,41.7
+202,Rajapalayam,Virudhunagar,nan,nan%,21.4%,28.2,17.0,21.9,3.1,SPA,6.2,🔴 TOSS-UP,S. Thangapandian (DMK),J. Priscilla Pandian (BJP),K. Jegadeshwari,False,,32.0,26.3,41.7
+203,Srivilliputhur,Virudhunagar,nan,nan%,21.4%,28.2,17.0,21.9,3.1,SPA,6.2,🔴 TOSS-UP,P. Mahalingam (CPI),M. Chandraprabha (AIADMK),A. Karthik,False,,32.0,26.3,41.7
+204,Sattur,Virudhunagar,nan,nan%,21.4%,28.2,17.0,21.9,3.1,SPA,6.2,🔴 TOSS-UP,A. Kadarkarairaj (DMK),Nainar Nagenthran (BJP),M. Ajith,False,,32.0,26.3,41.7
+205,Sivakasi,Virudhunagar,nan,nan%,21.4%,28.2,17.0,21.9,3.1,SPA,6.2,🔴 TOSS-UP,G. Ashokan (INC),K.T. Rajenthrabhalaji (AIADMK),S. Keerthana,False,,32.0,26.3,41.7
+206,Virudhunagar,Virudhunagar,nan,nan%,21.4%,28.2,17.0,21.9,3.1,SPA,6.2,🔴 TOSS-UP,Vijayaprabhakar (DMDK),V.G. Ganesan (AIADMK),P. Selvam,False,,32.0,26.3,41.7
+207,Aruppukkottai,Virudhunagar,nan,nan%,21.4%,28.2,17.0,21.9,3.1,SPA,6.2,🔴 TOSS-UP,K.K.S.S.R. Ramachandran (DMK),S. Sethupathy (AIADMK),K. Karthik Kumar,False,,32.0,26.3,41.7
+208,Tiruchuli,Virudhunagar,nan,nan%,21.4%,28.2,17.0,21.9,3.1,SPA,6.2,🔴 TOSS-UP,Thangam Thenarasu (DMK),M.S.R. Rajavarman (AIADMK),S. Samayan,False,,32.0,26.3,41.7
+209,Paramakudi,Ramanathapuram,DMK,46.6%,17.6%,59.7,17.2,20.2,3.0,SPA,39.5,🟢 SAFE,K.K. Advocate Kathiravan (DMK),S. Muthiah (AIADMK),G. Gopirajan,False,TVK manifesto strongly resonates (urban/coastal),29.2,22.8,48.0
+210,Tiruvadanai,Ramanathapuram,INC,39.3%,17.6%,57.5,18.7,20.6,3.1,SPA,36.9,🟢 SAFE,Rm. Karumanickam (INC),M. Keerthika (AIADMK),Rajeev,True,TVK manifesto strongly resonates (urban/coastal),29.2,22.8,48.0
+211,Ramanathapuram,Ramanathapuram,DMK,51.9%,17.6%,59.6,17.2,20.2,3.0,SPA,39.5,🟢 SAFE,Katharbatcha Muthuramalingam (DMK),K. Gbs Nagendran (BJP),Shahul Hameed,False,TVK manifesto strongly resonates (urban/coastal),29.2,22.8,48.0
+212,Mudhukulathur,Ramanathapuram,DMK,46.1%,17.6%,59.4,17.5,20.2,3.0,SPA,39.2,🟢 SAFE,R.S. Rajakannappan (DMK),S. Pandi (AIADMK),B. Malarvizhi,False,TVK manifesto strongly resonates (urban/coastal),29.2,22.8,48.0
+213,Vilathikulam,Thoothukudi,DMK,54.4%,21.4%,58.9,16.1,22.0,2.9,SPA,36.9,🟢 SAFE,G.V. Markandayan (DMK),R. Sathya (AIADMK),P. Kasiram,False,TVK manifesto strongly resonates (urban/coastal),30.7,23.2,46.0
+214,Thoothukkudi,Thoothukudi,DMK,49.0%,21.4%,59.1,15.9,22.0,2.9,SPA,37.1,🟢 SAFE,P. Geetha Jeevan (DMK),S.T. Chellapandian (AIADMK),Srinath,False,TVK manifesto strongly resonates (urban/coastal),30.7,23.2,46.0
+215,Tiruchendur,Thoothukudi,DMK,50.6%,21.4%,59.0,16.0,22.0,2.9,SPA,37.0,🟢 SAFE,R. Anitha Radhakrishnan (DMK),K.R.M. Radhakrishnan (BJP),J. Murugan,False,TVK manifesto strongly resonates (urban/coastal),30.7,23.2,46.0
+216,Srivaikuntam,Thoothukudi,INC,46.8%,21.4%,59.1,15.9,22.0,2.9,SPA,37.1,🟢 SAFE,S. Oorvasi Amirtharaj (INC),S.P. Shanmuganathan (AIADMK),G. Saravanan,False,TVK manifesto strongly resonates (urban/coastal),30.7,23.2,46.0
+217,Ottapidaram,Thoothukudi,DMK,41.1%,21.4%,59.0,16.0,22.0,2.9,SPA,37.0,🟢 SAFE,P.M. Ramajeyam (DMK),R. Sundararaj (AMMK),P. Mathanraja,False,TVK manifesto strongly resonates (urban/coastal),30.7,23.2,46.0
+218,Kovilpatti,Thoothukudi,ADMK,37.9%,21.4%,27.6,47.1,22.0,2.9,NDA,19.6,🟡 LIKELY,K. Karunanithi (DMK),C. Kadambur Raju (AIADMK),S. Balasubramanian,False,,30.7,23.2,46.0
+219,Sankarankovil,Tenkasi,DMK,38.9%,18.2%,58.4,19.3,19.3,3.0,SPA,39.1,🟢 SAFE,Sangai Ganesan (INC),Dhilipan Jaishankar (AIADMK),C. Ramarajan,False,,32.0,26.3,41.7
+220,Vasudevanallur,Tenkasi,MDMK,39.1%,18.2%,59.8,17.9,19.3,3.0,SPA,40.6,🟢 SAFE,E. Raja (DMK),Ananthan Ayyasamy (BJP),R. Amutharani,False,,32.0,26.3,41.7
+221,Kadayanallur,Tenkasi,ADMK,43.1%,18.2%,28.6,48.8,19.3,3.0,NDA,20.2,🟢 SAFE,T.M. Rajendran (DMK),C. Krishnamurali (AIADMK),R.K. Abdul Jaleel,False,,32.0,26.3,41.7
+222,Tenkasi,Tenkasi,INC,41.7%,18.2%,59.8,17.8,19.3,3.0,SPA,40.6,🟢 SAFE,Kalai Kathiravan (DMK),S. Selva Mohandas Pandian (AIADMK),A. Rajaprakash,False,,32.0,26.3,41.7
+223,Alangulam,Tenkasi,ADMK,36.4%,18.2%,28.8,48.5,19.3,3.0,NDA,19.6,🟡 LIKELY,Paul Manoj Pandian (DMK),K.R.P. Prabakaran (AIADMK),Vibin Chakkaravarthy,False,,32.0,26.3,41.7
+224,Tirunelveli,Tirunelveli,BJP,46.7%,21.4%,27.8,47.3,21.8,2.9,NDA,19.5,🟡 LIKELY,S. Subramanian (DMK),Thachai Ganesaraja (AIADMK),R.S. Murughan,False,,31.4,23.7,44.9
+225,Ambasamudram,Tirunelveli,ADMK,48.0%,21.4%,27.9,47.2,21.8,2.9,NDA,19.3,🟡 LIKELY,V.P. Durai (INC),Esakki Subaya (AIADMK),S. Rajagopal,False,,31.4,23.7,44.9
+226,Palayamkottai,Tirunelveli,DMK,55.3%,21.4%,59.3,15.9,21.8,2.9,SPA,37.5,🟢 SAFE,M. Abdul Wahab (DMK),Syed Sulthan Samsudeen (AIADMK),Maria John,False,,31.4,23.7,44.9
+227,Nanguneri,Tirunelveli,INC,39.4%,21.4%,58.3,16.1,21.8,2.9,SPA,36.5,🟢 SAFE,R. Ruby Manoharan (INC),R. Esakkimuthu (AMMK),V. Reddiarpatti Narayanan,False,,31.4,23.7,44.9
+228,Radhapuram,Tirunelveli,DMK,44.0%,21.4%,59.0,16.2,21.8,2.9,SPA,37.2,🟢 SAFE,M. Appavu (DMK),S.P. Balakrishnan (BJP),Sathish Christopher,False,,31.4,23.7,44.9
+229,Kanniyakumari,Kanniyakumari,ADMK,48.8%,18.9%,28.3,49.0,19.6,3.0,NDA,20.7,🟢 SAFE,R. Mahesh (DMK),N. Thalavai Sundaram (AIADMK),S.R. Madhavan,False,,32.0,26.3,41.7
+230,Nagercoil,Kanniyakumari,BJP,48.2%,18.9%,28.5,48.8,19.6,3.0,NDA,20.4,🟢 SAFE,Austin (DMK),M.R. Gandhi (BJP),G. Bervin Kings,False,,32.0,26.3,41.7
+231,Colachal,Kanniyakumari,INC,48.2%,18.9%,59.9,17.5,19.6,3.0,SPA,40.3,🟢 SAFE,Tharahai Cuthbert (INC),T. Sivakumar (BJP),Prem Alex Lawrence,False,,32.0,26.3,41.7
+232,Padmanabhapuram,Kanniyakumari,DMK,51.6%,18.9%,59.9,17.5,19.6,3.0,SPA,40.3,🟢 SAFE,R. Chellaswamy (CPI(M)),P. Ramesh (BJP),S. Krishna Kumar,False,,32.0,26.3,41.7
+233,Vilavancode,Kanniyakumari,INC,57.7%,18.9%,60.0,17.4,19.6,3.0,SPA,40.4,🟢 SAFE,T.T. Praveen (INC),S. Vijayadharani (BJP),K. Michael Kumar,False,,32.0,26.3,41.7
+234,Killiyoor,Kanniyakumari,INC,59.8%,18.9%,60.0,17.4,19.6,3.0,SPA,40.3,🟢 SAFE,S. Rajesh Kumar (INC),J. Nivin Simon (BJP),S. Sabin,False,,32.0,26.3,41.7

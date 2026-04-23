@@ -1,0 +1,1515 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TN 2026 Election Manifesto Comparison — Who Will Make Tamil Nadu Better?</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Tamil:wght@400;700&display=swap"
+    rel="stylesheet">
+  <style>
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --dmk: #E8175D;
+      --aiadmk: #FF6B00;
+      --tvk: #1E88E5;
+      --ntk: #2E7D32;
+      --bg: #0A0A0F;
+      --card: #13131A;
+      --card2: #1A1A25;
+      --border: rgba(255, 255, 255, 0.06);
+      --text: #F0F0F8;
+      --sub: #8A8AA8;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      overflow-x: hidden;
+    }
+
+    /* ── Hero ──────────────────────────────────────────────────────────── */
+    .hero {
+      position: relative;
+      padding: 80px 24px 60px;
+      text-align: center;
+      background: radial-gradient(ellipse 80% 50% at 50% -20%, rgba(232, 23, 93, 0.18) 0%, transparent 70%);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.02'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+      pointer-events: none;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(232, 23, 93, 0.12);
+      border: 1px solid rgba(232, 23, 93, 0.3);
+      color: #E8175D;
+      padding: 6px 16px;
+      border-radius: 100px;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-bottom: 24px;
+    }
+
+    .hero h1 {
+      font-size: clamp(28px, 5vw, 52px);
+      font-weight: 900;
+      line-height: 1.1;
+      margin-bottom: 16px;
+      background: linear-gradient(135deg, #ffffff 0%, #a0a0d0 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero p {
+      font-size: 16px;
+      color: var(--sub);
+      max-width: 600px;
+      margin: 0 auto 40px;
+      line-height: 1.6;
+    }
+
+    .election-date {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border);
+      padding: 8px 20px;
+      border-radius: 100px;
+      font-size: 14px;
+      color: var(--sub);
+    }
+
+    .election-date span {
+      color: #fff;
+      font-weight: 600;
+    }
+
+    /* ── Nav Tabs ──────────────────────────────────────────────────────── */
+    .tabs-wrap {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(10, 10, 15, 0.95);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      padding: 0 24px;
+    }
+
+    .tabs {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      gap: 4px;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+
+    .tabs::-webkit-scrollbar {
+      display: none;
+    }
+
+    .tab {
+      padding: 16px 20px;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--sub);
+      cursor: pointer;
+      border: none;
+      background: none;
+      border-bottom: 2px solid transparent;
+      white-space: nowrap;
+      transition: all 0.2s;
+    }
+
+    .tab:hover {
+      color: var(--text);
+    }
+
+    .tab.active {
+      color: #fff;
+      border-bottom-color: var(--dmk);
+    }
+
+    /* ── Container ─────────────────────────────────────────────────────── */
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 40px 24px;
+    }
+
+    /* ── Section ───────────────────────────────────────────────────────── */
+    .section {
+      display: none;
+    }
+
+    .section.active {
+      display: block;
+    }
+
+    .section-title {
+      font-size: 22px;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .section-sub {
+      font-size: 14px;
+      color: var(--sub);
+      margin-bottom: 32px;
+    }
+
+    /* ── Party Cards ───────────────────────────────────────────────────── */
+    .party-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+      margin-bottom: 40px;
+    }
+
+    .party-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+      position: relative;
+      overflow: hidden;
+      transition: transform 0.2s;
+    }
+
+    .party-card:hover {
+      transform: translateY(-3px);
+    }
+
+    .party-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+    }
+
+    .party-card.dmk::before {
+      background: var(--dmk);
+    }
+
+    .party-card.aiadmk::before {
+      background: var(--aiadmk);
+    }
+
+    .party-card.tvk::before {
+      background: var(--tvk);
+    }
+
+    .party-card.ntk::before {
+      background: var(--ntk);
+    }
+
+    .party-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
+    .party-logo {
+      width: 44px;
+      height: 44px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      font-weight: 900;
+      color: #fff;
+      flex-shrink: 0;
+    }
+
+    .party-logo.dmk {
+      background: var(--dmk);
+    }
+
+    .party-logo.aiadmk {
+      background: var(--aiadmk);
+    }
+
+    .party-logo.tvk {
+      background: var(--tvk);
+    }
+
+    .party-logo.ntk {
+      background: var(--ntk);
+    }
+
+    .party-name {
+      font-size: 16px;
+      font-weight: 700;
+    }
+
+    .party-leader {
+      font-size: 12px;
+      color: var(--sub);
+    }
+
+    .promise-list {
+      list-style: none;
+    }
+
+    .promise-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      font-size: 13px;
+      line-height: 1.5;
+      padding: 7px 0;
+      border-bottom: 1px solid var(--border);
+      color: #cccce0;
+    }
+
+    .promise-list li:last-child {
+      border-bottom: none;
+    }
+
+    .promise-list li::before {
+      content: '›';
+      font-size: 16px;
+      font-weight: 700;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    .party-card.dmk .promise-list li::before {
+      color: var(--dmk);
+    }
+
+    .party-card.aiadmk .promise-list li::before {
+      color: var(--aiadmk);
+    }
+
+    .party-card.tvk .promise-list li::before {
+      color: var(--tvk);
+    }
+
+    .party-card.ntk .promise-list li::before {
+      color: var(--ntk);
+    }
+
+    /* ── Comparison Table ──────────────────────────────────────────────── */
+    .compare-table-wrap {
+      overflow-x: auto;
+      margin-bottom: 40px;
+      border-radius: 16px;
+    }
+
+    .compare-table {
+      width: 100%;
+      border-collapse: collapse;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+    }
+
+    .compare-table th {
+      padding: 16px 20px;
+      font-size: 13px;
+      font-weight: 700;
+      text-align: center;
+      white-space: nowrap;
+    }
+
+    .compare-table th.topic-col {
+      text-align: left;
+      background: var(--card2);
+      color: var(--sub);
+    }
+
+    .compare-table th.dmk-col {
+      background: rgba(232, 23, 93, 0.1);
+      color: var(--dmk);
+    }
+
+    .compare-table th.aiadmk-col {
+      background: rgba(255, 107, 0, 0.1);
+      color: var(--aiadmk);
+    }
+
+    .compare-table th.tvk-col {
+      background: rgba(30, 136, 229, 0.1);
+      color: var(--tvk);
+    }
+
+    .compare-table th.ntk-col {
+      background: rgba(46, 125, 50, 0.1);
+      color: var(--ntk);
+    }
+
+    .compare-table td {
+      padding: 14px 20px;
+      font-size: 13px;
+      line-height: 1.5;
+      border-top: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    .compare-table td.topic {
+      font-weight: 600;
+      color: var(--sub);
+      background: var(--card2);
+    }
+
+    .compare-table tr:hover td {
+      background: rgba(255, 255, 255, 0.02);
+    }
+
+    .compare-table td.dmk-cell {
+      color: #f0c0cc;
+    }
+
+    .compare-table td.aiadmk-cell {
+      color: #f0d0b0;
+    }
+
+    .compare-table td.tvk-cell {
+      color: #b0d0f0;
+    }
+
+    .compare-table td.ntk-cell {
+      color: #b0e0b0;
+    }
+
+    /* ── Scorecard ─────────────────────────────────────────────────────── */
+    .score-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+      margin-bottom: 40px;
+    }
+
+    .score-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .score-card::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+    }
+
+    .score-card.dmk::after {
+      background: var(--dmk);
+    }
+
+    .score-card.aiadmk::after {
+      background: var(--aiadmk);
+    }
+
+    .score-card.tvk::after {
+      background: var(--tvk);
+    }
+
+    .score-card.ntk::after {
+      background: var(--ntk);
+    }
+
+    .score-party {
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .score-card.dmk .score-party {
+      color: var(--dmk);
+    }
+
+    .score-card.aiadmk .score-party {
+      color: var(--aiadmk);
+    }
+
+    .score-card.tvk .score-party {
+      color: var(--tvk);
+    }
+
+    .score-card.ntk .score-party {
+      color: var(--ntk);
+    }
+
+    .score-number {
+      font-size: 52px;
+      font-weight: 900;
+      line-height: 1;
+      margin: 8px 0 4px;
+    }
+
+    .score-card.dmk .score-number {
+      color: var(--dmk);
+    }
+
+    .score-card.aiadmk .score-number {
+      color: var(--aiadmk);
+    }
+
+    .score-card.tvk .score-number {
+      color: var(--tvk);
+    }
+
+    .score-card.ntk .score-number {
+      color: var(--ntk);
+    }
+
+    .score-label {
+      font-size: 12px;
+      color: var(--sub);
+      margin-bottom: 16px;
+    }
+
+    .score-bars {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      text-align: left;
+    }
+
+    .score-bar-item {}
+
+    .score-bar-label {
+      display: flex;
+      justify-content: space-between;
+      font-size: 11px;
+      color: var(--sub);
+      margin-bottom: 4px;
+    }
+
+    .score-bar-track {
+      height: 6px;
+      background: rgba(255, 255, 255, 0.06);
+      border-radius: 100px;
+      overflow: hidden;
+    }
+
+    .score-bar-fill {
+      height: 100%;
+      border-radius: 100px;
+      transition: width 1s ease;
+    }
+
+    .dmk .score-bar-fill {
+      background: var(--dmk);
+    }
+
+    .aiadmk .score-bar-fill {
+      background: var(--aiadmk);
+    }
+
+    .tvk .score-bar-fill {
+      background: var(--tvk);
+    }
+
+    .ntk .score-bar-fill {
+      background: var(--ntk);
+    }
+
+    /* ── Verdict ───────────────────────────────────────────────────────── */
+    .verdict-box {
+      background: linear-gradient(135deg, rgba(232, 23, 93, 0.08) 0%, rgba(30, 136, 229, 0.08) 100%);
+      border: 1px solid rgba(232, 23, 93, 0.2);
+      border-radius: 20px;
+      padding: 32px;
+      margin-bottom: 32px;
+    }
+
+    .verdict-title {
+      font-size: 20px;
+      font-weight: 800;
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .verdict-body {
+      font-size: 14px;
+      color: var(--sub);
+      line-height: 1.8;
+    }
+
+    .verdict-body strong {
+      color: var(--text);
+    }
+
+    .winner-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(232, 23, 93, 0.15);
+      border: 1px solid rgba(232, 23, 93, 0.4);
+      color: var(--dmk);
+      padding: 10px 20px;
+      border-radius: 100px;
+      font-size: 14px;
+      font-weight: 700;
+      margin: 16px 0;
+    }
+
+    /* ── Category Pills ────────────────────────────────────────────────── */
+    .cat-pill {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 100px;
+      font-size: 11px;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+
+    .cat-pill.welfare {
+      background: rgba(232, 23, 93, 0.12);
+      color: #E8175D;
+    }
+
+    .cat-pill.economy {
+      background: rgba(255, 193, 7, 0.12);
+      color: #FFC107;
+    }
+
+    .cat-pill.infra {
+      background: rgba(0, 188, 212, 0.12);
+      color: #00BCD4;
+    }
+
+    .cat-pill.edu {
+      background: rgba(156, 39, 176, 0.12);
+      color: #9C27B0;
+    }
+
+    .cat-pill.agri {
+      background: rgba(76, 175, 80, 0.12);
+      color: #4CAF50;
+    }
+
+    .cat-pill.gov {
+      background: rgba(255, 152, 0, 0.12);
+      color: #FF9800;
+    }
+
+    /* ── ML Prediction Integration ─────────────────────────────────────── */
+    .ml-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 24px;
+    }
+
+    .ml-box h3 {
+      font-size: 16px;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .ml-box p {
+      font-size: 13px;
+      color: var(--sub);
+      margin-bottom: 16px;
+    }
+
+    .seat-bars {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .seat-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .seat-alliance {
+      width: 90px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--sub);
+    }
+
+    .seat-track {
+      flex: 1;
+      height: 28px;
+      background: rgba(255, 255, 255, 0.04);
+      border-radius: 6px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .seat-fill {
+      height: 100%;
+      border-radius: 6px;
+      display: flex;
+      align-items: center;
+      padding-left: 10px;
+      font-size: 12px;
+      font-weight: 700;
+      color: #fff;
+      transition: width 1s ease;
+    }
+
+    .seat-count {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--sub);
+    }
+
+    /* ── Responsive ────────────────────────────────────────────────────── */
+    @media (max-width: 768px) {
+      .party-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .score-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .hero h1 {
+        font-size: 28px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .party-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .score-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* ── Animations ────────────────────────────────────────────────────── */
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .section.active {
+      animation: fadeUp 0.4s ease both;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ── HERO ───────────────────────────────────────────────────────────────── -->
+  <div class="hero">
+    <div class="hero-badge">🗳️ TN 2026 General Election • April 23, 2026</div>
+    <h1>TN Election Manifesto<br>Comparison</h1>
+    <p>Who will make Tamil Nadu better? A data-driven analysis of every party's promises, feasibility, and governance
+      vision — backed by our ML prediction model.</p>
+    <div class="election-date">
+      Polling: <span>April 23, 2026</span> &nbsp;|&nbsp; Result: <span>May 4, 2026</span> &nbsp;|&nbsp; Seats:
+      <span>234</span>
+    </div>
+  </div>
+
+  <!-- ── TABS ───────────────────────────────────────────────────────────────── -->
+  <div class="tabs-wrap">
+    <div class="tabs">
+      <button class="tab active" onclick="showTab('overview')">🏠 Overview</button>
+      <button class="tab" onclick="showTab('welfare')">💰 Welfare</button>
+      <button class="tab" onclick="showTab('economy')">📈 Economy & Jobs</button>
+      <button class="tab" onclick="showTab('infra')">🏗️ Infrastructure</button>
+      <button class="tab" onclick="showTab('education')">🎓 Education</button>
+      <button class="tab" onclick="showTab('scorecard')">⭐ Scorecard</button>
+      <button class="tab" onclick="showTab('verdict')">🏆 Verdict</button>
+    </div>
+  </div>
+
+  <div class="container">
+
+    <!-- ── OVERVIEW ──────────────────────────────────────────────────────── -->
+    <div id="overview" class="section active">
+      <div class="section-title">Party Overview & Top Promises</div>
+      <div class="section-sub">Key highlights from each party's official 2026 election manifesto</div>
+
+      <div class="party-grid">
+        <!-- DMK -->
+        <div class="party-card dmk">
+          <div class="party-header">
+            <div class="party-logo dmk">D</div>
+            <div>
+              <div class="party-name">DMK Alliance (SPA)</div>
+              <div class="party-leader">M.K. Stalin | Incumbents</div>
+            </div>
+          </div>
+          <div style="margin-bottom:12px">
+            <span class="cat-pill welfare">Welfare</span>
+            <span class="cat-pill economy">Economy</span>
+            <span class="cat-pill infra">Infrastructure</span>
+          </div>
+          <ul class="promise-list">
+            <li>₹2,000/month for women (KMUT enhancement from ₹1,000)</li>
+            <li>₹8,000 coupon for home appliance purchase (Illatharasi Scheme)</li>
+            <li>35 lakh free laptops to college students</li>
+            <li>₹2,000/month college student stipend (Pudhumai Penn)</li>
+            <li>50 lakh jobs over 5 years</li>
+            <li>₹10,000 Cr AI & Gaming hub in Chennai</li>
+            <li>Free electric pumps for 20 lakh farmers</li>
+            <li>Paddy MSP raised to ₹3,500/quintal</li>
+            <li>Metro Rail completion by 2028</li>
+            <li>₹10 lakh health insurance for all</li>
+          </ul>
+        </div>
+
+        <!-- AIADMK -->
+        <div class="party-card aiadmk">
+          <div class="party-header">
+            <div class="party-logo aiadmk">A</div>
+            <div>
+              <div class="party-name">AIADMK Alliance (NDA)</div>
+              <div class="party-leader">Edappadi K. Palaniswami</div>
+            </div>
+          </div>
+          <div style="margin-bottom:12px">
+            <span class="cat-pill welfare">Welfare</span>
+            <span class="cat-pill infra">Infrastructure</span>
+            <span class="cat-pill agri">Agriculture</span>
+          </div>
+          <ul class="promise-list">
+            <li>₹2,000/month for women heads of household</li>
+            <li>Free refrigerators for all eligible families</li>
+            <li>Phased closure of state-run liquor shops (TASMAC)</li>
+            <li>Medical tourism hub development</li>
+            <li>New government jobs for youth (1 lakh annuncialed)</li>
+            <li>Free land for landless poor</li>
+            <li>Increase ration card benefits</li>
+            <li>Free gold for Pongal, Diwali for women</li>
+            <li>Farm loan waivers for all districts</li>
+            <li>Resumption of Cauvery River water projects</li>
+          </ul>
+        </div>
+
+        <!-- TVK -->
+        <div class="party-card tvk">
+          <div class="party-header">
+            <div class="party-logo tvk">V</div>
+            <div>
+              <div class="party-name">TVK (Tamilaga Vettri Kazhagam)</div>
+              <div class="party-leader">Vijay (Joseph Vijay) | First Election</div>
+            </div>
+          </div>
+          <div style="margin-bottom:12px">
+            <span class="cat-pill gov">Governance</span>
+            <span class="cat-pill economy">Economy</span>
+            <span class="cat-pill edu">Education</span>
+          </div>
+          <ul class="promise-list">
+            <li>₹2,500/month for women (highest pledge)</li>
+            <li>₹4,000/month for unemployed youth (aged 29+)</li>
+            <li>Free electricity up to 200 units/month</li>
+            <li>Free LPG cylinder every month</li>
+            <li>AI Ministry + AI-powered governance platform</li>
+            <li>100 modern schools with smart classrooms</li>
+            <li>Interest-free education loans for all</li>
+            <li>₹1,500/month internship stipend for youth</li>
+            <li>Economic growth target: 12% GSDP by 2031</li>
+            <li>Separate budget for Tamil Language & Culture</li>
+          </ul>
+        </div>
+
+        <!-- NTK -->
+        <div class="party-card ntk">
+          <div class="party-header">
+            <div class="party-logo ntk">N</div>
+            <div>
+              <div class="party-name">NTK (Naam Tamilar Katchi)</div>
+              <div class="party-leader">Seeman | Tamil identity focus</div>
+            </div>
+          </div>
+          <div style="margin-bottom:12px">
+            <span class="cat-pill gov">Governance</span>
+            <span class="cat-pill agri">Agrarian</span>
+            <span class="cat-pill welfare">Social Justice</span>
+          </div>
+          <ul class="promise-list">
+            <li>33% women reservation in all govt jobs</li>
+            <li>Multiple functional administrative capitals</li>
+            <li>River interlinking for water security</li>
+            <li>Climate-resilient agriculture framework</li>
+            <li>Complete TASMAC closure</li>
+            <li>Free education from primary to PhD</li>
+            <li>No toll roads in Tamil Nadu</li>
+            <li>Abolish caste-based reservation (universal economic basis)</li>
+            <li>Tamil as sole official language</li>
+            <li>Eelam support & Sri Lanka Tamil rights</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- ML Integration Box -->
+      <div class="ml-box">
+        <h3>🤖 ML Model Seat Projection (Hybrid GBM + Survey)</h3>
+        <p>Based on our Gradient Boosting model trained on 1,080 historical election rows + 4-survey opinion ensemble
+        </p>
+        <div class="seat-bars">
+          <div class="seat-row">
+            <div class="seat-alliance">SPA (DMK+)</div>
+            <div class="seat-track">
+              <div class="seat-fill" style="width:76.1%; background:var(--dmk);">178 seats</div>
+            </div>
+            <div class="seat-count">178</div>
+          </div>
+          <div class="seat-row">
+            <div class="seat-alliance">NDA (ADMK+)</div>
+            <div class="seat-track">
+              <div class="seat-fill" style="width:23.9%; background:var(--aiadmk);">56 seats</div>
+            </div>
+            <div class="seat-count">56</div>
+          </div>
+          <div class="seat-row">
+            <div class="seat-alliance">TVK</div>
+            <div class="seat-track">
+              <div class="seat-fill" style="width:1%; background:var(--tvk);">~0–2</div>
+            </div>
+            <div class="seat-count">0–2*</div>
+          </div>
+          <div class="seat-row">
+            <div class="seat-alliance">NTK</div>
+            <div class="seat-track">
+              <div class="seat-fill" style="width:0.5%; background:var(--ntk);"></div>
+            </div>
+            <div class="seat-count">0</div>
+          </div>
+        </div>
+        <p style="margin-top:12px;font-size:11px;color:var(--sub)">*TVK's 20.3% vote share doesn't convert to seats due
+          to FPTP system; acts primarily as a spoiler. Lokpol projects 8–10 TVK seats.</p>
+      </div>
+    </div>
+
+    <!-- ── WELFARE ────────────────────────────────────────────────────────── -->
+    <div id="welfare" class="section">
+      <div class="section-title">💰 Welfare Schemes Comparison</div>
+      <div class="section-sub">Direct benefit transfers, financial assistance, and social security promises</div>
+
+      <div class="compare-table-wrap">
+        <table class="compare-table">
+          <thead>
+            <tr>
+              <th class="topic-col">Scheme / Benefit</th>
+              <th class="dmk-col">🔴 DMK</th>
+              <th class="aiadmk-col">🟠 AIADMK</th>
+              <th class="tvk-col">🔵 TVK</th>
+              <th class="ntk-col">🟢 NTK</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="topic">Women monthly aid</td>
+              <td class="dmk-cell">₹2,000/month<br><small>(up from ₹1,000)</small></td>
+              <td class="aiadmk-cell">₹2,000/month</td>
+              <td class="tvk-cell"><strong>₹2,500/month</strong><br><small>(highest pledge)</small></td>
+              <td class="ntk-cell">Not specified (focus on employment)</td>
+            </tr>
+            <tr>
+              <td class="topic">Unemployment allowance</td>
+              <td class="dmk-cell">₹1,500/month (skill training stipend)</td>
+              <td class="aiadmk-cell">Not specified</td>
+              <td class="tvk-cell"><strong>₹4,000/month</strong> for youth 29+</td>
+              <td class="ntk-cell">Universal basic income proposal</td>
+            </tr>
+            <tr>
+              <td class="topic">Free household goods</td>
+              <td class="dmk-cell">₹8,000 appliance coupon (washing machine/fridge/TV)</td>
+              <td class="aiadmk-cell">Free refrigerators<br>Free gold twice a year</td>
+              <td class="tvk-cell">Free LPG monthly</td>
+              <td class="ntk-cell">–</td>
+            </tr>
+            <tr>
+              <td class="topic">Old age pension</td>
+              <td class="dmk-cell">₹2,000/month (from ₹1,500)</td>
+              <td class="aiadmk-cell">₹2,500/month</td>
+              <td class="tvk-cell">₹3,000/month</td>
+              <td class="ntk-cell">₹5,000/month (bold claim)</td>
+            </tr>
+            <tr>
+              <td class="topic">Health insurance</td>
+              <td class="dmk-cell">₹10 lakh coverage; income ceiling raised to ₹5L/yr</td>
+              <td class="aiadmk-cell">Medical tourism; expand Amma clinics</td>
+              <td class="tvk-cell">Universal health card</td>
+              <td class="ntk-cell">Free govt hospitals for all; ban private hospital profiteering</td>
+            </tr>
+            <tr>
+              <td class="topic">TASMAC (liquor)</td>
+              <td class="dmk-cell">No major change planned</td>
+              <td class="aiadmk-cell">Phased closure</td>
+              <td class="tvk-cell">Not specified</td>
+              <td class="ntk-cell">Complete immediate closure</td>
+            </tr>
+            <tr>
+              <td class="topic">Electricity subsidy</td>
+              <td class="dmk-cell">Continuing existing free units scheme</td>
+              <td class="aiadmk-cell">200 units free/month</td>
+              <td class="tvk-cell"><strong>200 units free/month</strong></td>
+              <td class="ntk-cell">500 units free/month</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- ── ECONOMY ────────────────────────────────────────────────────────── -->
+    <div id="economy" class="section">
+      <div class="section-title">📈 Economy, Jobs & Industry</div>
+      <div class="section-sub">Employment targets, industrial investment, and economic growth promises</div>
+
+      <div class="compare-table-wrap">
+        <table class="compare-table">
+          <thead>
+            <tr>
+              <th class="topic-col">Area</th>
+              <th class="dmk-col">🔴 DMK</th>
+              <th class="aiadmk-col">🟠 AIADMK</th>
+              <th class="tvk-col">🔵 TVK</th>
+              <th class="ntk-col">🟢 NTK</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="topic">Job creation target</td>
+              <td class="dmk-cell">50 lakh jobs in 5 years</td>
+              <td class="aiadmk-cell">1 lakh govt jobs + private sector push</td>
+              <td class="tvk-cell">25 lakh jobs; 12% GSDP growth by 2031</td>
+              <td class="ntk-cell">Priority hiring for Tamils in all TN industries</td>
+            </tr>
+            <tr>
+              <td class="topic">IT & Technology</td>
+              <td class="dmk-cell">₹10,000 Cr AI & Gaming hub (Chennai); new tech parks in all districts</td>
+              <td class="aiadmk-cell">Cyberpark expansion in Coimbatore, Salem</td>
+              <td class="tvk-cell">AI Ministry; AI-powered governance; 2 lakh IT jobs by 2030</td>
+              <td class="ntk-cell">Tamil-first tech policy; open-source government software</td>
+            </tr>
+            <tr>
+              <td class="topic">Investment attraction</td>
+              <td class="dmk-cell">Global Investors Meet 2.0; ₹6L Cr committed in 5 yrs</td>
+              <td class="aiadmk-cell">Business-friendly single-window clearance</td>
+              <td class="tvk-cell">Special Economic Zones in each zone</td>
+              <td class="ntk-cell">Nationalize key industries; restrict foreign corporate control</td>
+            </tr>
+            <tr>
+              <td class="topic">MSME support</td>
+              <td class="dmk-cell">Interest-free loans for micro enterprises up to ₹10L</td>
+              <td class="aiadmk-cell">MSME clusters in tier-2 cities</td>
+              <td class="tvk-cell">₹1L startup fund with zero collateral</td>
+              <td class="ntk-cell">Co-operative business model promotion</td>
+            </tr>
+            <tr>
+              <td class="topic">Agriculture & farmers</td>
+              <td class="dmk-cell">Paddy MSP ₹3,500/qt; free electric pumps for 20L farmers; sugarcane ₹4,500/tonne</td>
+              <td class="aiadmk-cell">Farm loan waivers; Cauvery project; crop insurance expansion</td>
+              <td class="tvk-cell">Drone-based precision farming; cold storage in every block</td>
+              <td class="ntk-cell">Complete ban on GM crops; organic farming mandate; Cauvery waters</td>
+            </tr>
+            <tr>
+              <td class="topic">Global cities plan</td>
+              <td class="dmk-cell">4 new Global Cities near Madurai, Tiruchi, Coimbatore, Salem</td>
+              <td class="aiadmk-cell">Medical tourism hub; pilgrimage circuit</td>
+              <td class="tvk-cell">Smart city in each zone</td>
+              <td class="ntk-cell">Multiple functional TN capitals for decentralization</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- ── INFRASTRUCTURE ─────────────────────────────────────────────────── -->
+    <div id="infra" class="section">
+      <div class="section-title">🏗️ Infrastructure & Urban Development</div>
+      <div class="section-sub">Roads, transport, water, housing, and city planning promises</div>
+
+      <div class="compare-table-wrap">
+        <table class="compare-table">
+          <thead>
+            <tr>
+              <th class="topic-col">Topic</th>
+              <th class="dmk-col">🔴 DMK</th>
+              <th class="aiadmk-col">🟠 AIADMK</th>
+              <th class="tvk-col">🔵 TVK</th>
+              <th class="ntk-col">🟢 NTK</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="topic">Chennai Metro</td>
+              <td class="dmk-cell">Complete Phase 2 by 2028; 1,000 new mini-buses</td>
+              <td class="aiadmk-cell">Extend to suburbs; suburban rail integration</td>
+              <td class="tvk-cell">Metro to all tier-2 cities by 2035</td>
+              <td class="ntk-cell">Free metro/bus for all students &amp; elderly</td>
+            </tr>
+            <tr>
+              <td class="topic">Flood &amp; drainage</td>
+              <td class="dmk-cell">Complete stormwater drains &amp; sewer network by 2027–28</td>
+              <td class="aiadmk-cell">Smart city flood sensors; ₹2,000 Cr flood plan</td>
+              <td class="tvk-cell">AI-based early warning flood system</td>
+              <td class="ntk-cell">River interlinking; restore ancient water bodies</td>
+            </tr>
+            <tr>
+              <td class="topic">Roads &amp; highways</td>
+              <td class="dmk-cell">4-lane upgrade for all state highways; pothole-free by 2027</td>
+              <td class="aiadmk-cell">₹15,000 Cr road development plan</td>
+              <td class="tvk-cell">Zero-toll expressways; EV charging at 10km intervals</td>
+              <td class="ntk-cell">Abolish all toll booths immediately</td>
+            </tr>
+            <tr>
+              <td class="topic">Housing</td>
+              <td class="dmk-cell">10L urban houses + 5L Kalaignar Kanavu Illam</td>
+              <td class="aiadmk-cell">Free land for landless poor; expand Amma housing</td>
+              <td class="tvk-cell">2 lakh affordable homes near industrial zones</td>
+              <td class="ntk-cell">Nationalize unused land; priority housing for Dalits</td>
+            </tr>
+            <tr>
+              <td class="topic">Water supply</td>
+              <td class="dmk-cell">Piped water to every household by 2028</td>
+              <td class="aiadmk-cell">Desalination plants + Cauvery water guarantee</td>
+              <td class="tvk-cell">24/7 piped water in urban areas by 2029</td>
+              <td class="ntk-cell">River linking as top priority; nationalize water resources</td>
+            </tr>
+            <tr>
+              <td class="topic">Traffic &amp; smart city</td>
+              <td class="dmk-cell">AI-powered traffic management in Chennai; 10 congestion projects by 2027</td>
+              <td class="aiadmk-cell">Flyovers in 20 congestion points</td>
+              <td class="tvk-cell">Full smart traffic system statewide</td>
+              <td class="ntk-cell">Decentralize to reduce Chennai traffic burden</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- ── EDUCATION ──────────────────────────────────────────────────────── -->
+    <div id="education" class="section">
+      <div class="section-title">🎓 Education, Youth & Governance</div>
+      <div class="section-sub">Schools, colleges, youth policies, and administration reform</div>
+
+      <div class="compare-table-wrap">
+        <table class="compare-table">
+          <thead>
+            <tr>
+              <th class="topic-col">Topic</th>
+              <th class="dmk-col">🔴 DMK</th>
+              <th class="aiadmk-col">🟠 AIADMK</th>
+              <th class="tvk-col">🔵 TVK</th>
+              <th class="ntk-col">🟢 NTK</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="topic">School education</td>
+              <td class="dmk-cell">CM Breakfast Scheme → Class 8; upgrade 1K govt schools</td>
+              <td class="aiadmk-cell">Amma schools digitization; free uniforms, books</td>
+              <td class="tvk-cell">100 modern smart schools; STEM focus</td>
+              <td class="ntk-cell">Tamil medium as primary mode; abolish fees</td>
+            </tr>
+            <tr>
+              <td class="topic">Higher education</td>
+              <td class="dmk-cell">35L free laptops; ₹2,000 stipend (Pudhumai Penn/Tamil Pudhalvan)</td>
+              <td class="aiadmk-cell">Expand engineering colleges; skill university</td>
+              <td class="tvk-cell">Interest-free education loans; free pg education</td>
+              <td class="ntk-cell">Free education from LKG to PhD</td>
+            </tr>
+            <tr>
+              <td class="topic">Youth / employment</td>
+              <td class="dmk-cell">₹1,500/month skill training stipend; 50L jobs in 5 years</td>
+              <td class="aiadmk-cell">Youth skill centers in every district</td>
+              <td class="tvk-cell">₹4,000 unemployment allowance; ₹1,500 internship</td>
+              <td class="ntk-cell">Prioritize Tamils in all TN hiring</td>
+            </tr>
+            <tr>
+              <td class="topic">Governance reform</td>
+              <td class="dmk-cell">Dravidian Model 2.0; anti-corruption cell; e-governance</td>
+              <td class="aiadmk-cell">Single-window clearance; reduce bureaucratic delays</td>
+              <td class="tvk-cell">AI Ministry; digital governance platform; RTI reform</td>
+              <td class="ntk-cell">Remove IAS officers from key posts; Tamil IPS/IAS pool</td>
+            </tr>
+            <tr>
+              <td class="topic">Tamil language &amp; culture</td>
+              <td class="dmk-cell">Tamil official language push; oppose NEET; oppose Hindi</td>
+              <td class="aiadmk-cell">NEET exemption; Tamil arts fund</td>
+              <td class="tvk-cell">Separate Tamil Language budget; Tamil tech ecosystem</td>
+              <td class="ntk-cell">Tamil sole official language; Eelam support; total anti-Hindi</td>
+            </tr>
+            <tr>
+              <td class="topic">Women &amp; gender</td>
+              <td class="dmk-cell">33% reservation in local bodies; Kalaignar Magalir Urimai</td>
+              <td class="aiadmk-cell">Women police stations; safety helplines</td>
+              <td class="tvk-cell">50% women in party; gender budgeting</td>
+              <td class="ntk-cell">33% women in all govt jobs; ban on child marriage enforcement</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- ── SCORECARD ──────────────────────────────────────────────────────── -->
+    <div id="scorecard" class="section">
+      <div class="section-title">⭐ Manifesto Scorecard</div>
+      <div class="section-sub">Independent analysis — rated on Feasibility, Specificity, Impact, Governance Quality, and
+        Innovation (each out of 10)</div>
+
+      <div class="score-grid">
+        <!-- DMK -->
+        <div class="score-card dmk">
+          <div class="score-party">DMK Alliance</div>
+          <div class="score-number">74</div>
+          <div class="score-label">out of 100</div>
+          <div class="score-bars">
+            <div class="score-bar-item">
+              <div class="score-bar-label"><span>Feasibility</span><span>8/10</span></div>
+              <div class="score-bar-track">
+                <div class="score-bar-fill" style="width:80%"></div>
+              </div>
+            </div>
+            <div class="score-bar-item">
+              <div class="score-bar-label"><span>Specificity</span><span>8/10</span></div>
+              <div class="score-bar-track">
+                <div class="score-bar-fill" style="width:80%"></div>
+              </div>
+            </div>
+            <div class="score-bar-item">
+              <div class="score-bar-label"><span>Impact</span><span>7/10</span></div>
+              <div class="score-bar-track">
+                <div class="score-bar-fill" style="width:70%"></div>
+              </div>
+            </div>
+            <div class="score-bar-item">
+              <div class="score-bar-label"><span>Governance Quality</span><span>8/10</span></div>
+              <div class="score-bar-track">
+                <div class="score-bar-fill" style="width:80%"></div>
+              </div>
+            </div>
+            <div class="score-bar-item">
+              <div class="score-bar-label"><span>Innovation</span><span>7/10</span></div>
+              <div class="score-bar-track">
+                <div class="score-bar-fill" style="width:70%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- AIADMK -->
+        <div class="score-card aiadmk">
+          <div class="score-party">AIADMK Alliance</div>
+          <div class="score-number">58</div>
+          <div class="score-label">out of 100</div>
+          <div class="score-bars">
+            <div class="score-bar-item">
+              <div class="score-bar-label"><span>Feasibility</span><span>6/10</span></div>
+              <div class="score-bar-track">
+                <div class="score-bar-fill" style="width:60%"></div>
+              </div>
+            </div>
+            <div class="score-bar-item">
+              <div class="score-bar-label"><span>Specificity</span><span>5/10</span></div>
+              <div class="score-bar-track">
+                <div class="score-bar-fill" style="width:50%"></div>
+              </div>
+            </div>
+            <div class="score-bar-item">
+              <div class="score-bar-label"><span>Impact</span><span>6/10</span></div>
+              <div class="score-bar-track">
+                <div class="score-bar-fill" style="width:60%"></div>
+              </div>
+            </div>
+            <div class="score-bar-item">
+              <div class="score-bar-label"><span>Governance Quality</span><span>6/10</span></div>
+              <div class="score-bar-track">
+                <div class="score-bar-fill" style="width:60%"></div>
+              </div>
+            </div>
+            <div class="score-bar-item">
+              <div class="score-bar-label"><span>Innovation</span><span>5/10</span></div>
+              <div class="score-bar-track">
+                <div class="score-bar-fill" style="width:50%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TVK -->
+        <div class="score-card tvk">
+          <div class="score-party">TVK (Vijay's Party)</div>
+          <div class="score-number">69</div>
+          <div class="score-label">out of 100</div>
+          <div class="score-bars">
+            <div class="score-bar-item">
+              <div class="score-bar-label"><span>Feasibility</span><span>5/10</span></div>
+              <div class="score-bar-track">
+                <div class="score-bar-fill" style="width:50%"></div>
+              </div>
+            </div>
+            <div class="score-bar-item">
+              <div class="score-bar-label"><span>Specificity</span><span>7/10</span></div>
+              <div class="score-bar-track">
+                <div class="score-bar-fill" style="width:70%"></div>
+              </div>
+            </div>
+            <div class="score-bar-item">
+              <div class="score-bar-label"><span>Impact</span><span>8/10</span></div>
+              <div class="score-bar-track">
+                <div class="score-bar-fill" style="width:80%"></div>
+              </div>
+            </div>
+            <div class="score-bar-item">
+              <div class="score-bar-label"><span>Governance Quality</span><span>7/10</span></div>
+              <div class="score-bar-track">
+                <div class="score-bar-fill" style="width:70%"></div>
+              </div>
+            </div>
+            <div class="score-bar-item">
+              <div class="score-bar-label"><span>Innovation</span><span>9/10</span></div>
+              <div class="score-bar-track">
+                <div class="score-bar-fill" style="width:90%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- NTK -->
+        <div class="score-card ntk">
+          <div class="score-party">NTK (Seeman's Party)</div>
+          <div class="score-number">51</div>
+          <div class="score-label">out of 100</div>
+          <div class="score-bars">
+            <div class="score-bar-item">
+              <div class="score-bar-label"><span>Feasibility</span><span>3/10</span></div>
+              <div class="score-bar-track">
+                <div class="score-bar-fill" style="width:30%"></div>
+              </div>
+            </div>
+            <div class="score-bar-item">
+              <div class="score-bar-label"><span>Specificity</span><span>6/10</span></div>
+              <div class="score-bar-track">
+                <div class="score-bar-fill" style="width:60%"></div>
+              </div>
+            </div>
+            <div class="score-bar-item">
+              <div class="score-bar-label"><span>Impact (if done)</span><span>8/10</span></div>
+              <div class="score-bar-track">
+                <div class="score-bar-fill" style="width:80%"></div>
+              </div>
+            </div>
+            <div class="score-bar-item">
+              <div class="score-bar-label"><span>Governance Quality</span><span>5/10</span></div>
+              <div class="score-bar-track">
+                <div class="score-bar-fill" style="width:50%"></div>
+              </div>
+            </div>
+            <div class="score-bar-item">
+              <div class="score-bar-label"><span>Innovation</span><span>7/10</span></div>
+              <div class="score-bar-track">
+                <div class="score-bar-fill" style="width:70%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="ml-box">
+        <h3>📊 Scoring Methodology</h3>
+        <p>Scores based on: (1) Fiscal feasibility given TN's budget (~₹3.78L Cr in 2025–26), (2) Specificity of
+          promises with timelines and targets, (3) Potential socioeconomic impact on 8 Cr population, (4) Quality of
+          governance reform proposals, (5) Innovation / novelty vs status quo. Source references: The Hindu, Hindustan
+          Times, OneIndia, IndiaToday, NDTV.</p>
+      </div>
+    </div>
+
+    <!-- ── VERDICT ────────────────────────────────────────────────────────── -->
+    <div id="verdict" class="section">
+      <div class="section-title">🏆 Who Will Make Tamil Nadu Better?</div>
+      <div class="section-sub">A data-backed, multi-factor verdict combining manifesto quality, governance capacity, and
+        ML election predictions</div>
+
+      <div class="verdict-box">
+        <div class="verdict-title">🏅 Overall Verdict</div>
+        <div class="winner-badge">🔴 DMK Alliance — Best Overall Package</div>
+        <div class="verdict-body">
+          Based on manifesto analysis combined with our ML model's prediction of <strong>178 SPA seats</strong>, the
+          DMK-led alliance presents the most <strong>feasible, specific, and implementation-ready</strong> governance
+          plan for Tamil Nadu.
+
+          <br><br>
+          <strong>Why DMK wins the manifesto comparison:</strong><br>
+          The DMK manifesto scores highest on feasibility (8/10) because it builds on <strong>5 years of proven
+            delivery</strong> — KMUT scheme (already delivering ₹1K/month), CM Breakfast scheme, Naan Mudhalvan (8L
+          youth enrolled), and ₹6L Cr investment commitments already signed. The "Chennai Super Six" is a highly
+          targeted, urban-specific plan with a clear ₹10,000 Cr investment for AI/gaming hub. The ₹50L job creation
+          target is ambitious but backed by real investments.
+
+          <br><br>
+          <strong>Why TVK is the most innovative manifesto (but seat-limited):</strong><br>
+          TVK's proposals — AI Ministry, free LPG, ₹2,500/month for women, ₹4,000 unemployment allowance — are the most
+          transformative. However, with <strong>no governance track record and likely 0–10 seats</strong>, TVK cannot
+          implement any of this in 2026. Their role is as a pressure group to push other parties toward youth-first
+          policies.
+
+          <br><br>
+          <strong>AIADMK's limitations:</strong><br>
+          The AIADMK manifesto repeats familiar 2021 themes (free gold, TASMAC closure) without new economic vision. EPS
+          faces a credibility deficit after the party's 2021 loss, and key promises like "phased TASMAC closure" were
+          also made in 2016 without implementation.
+
+          <br><br>
+          <strong>NTK's ideological but impractical manifesto:</strong><br>
+          Seeman's promises (₹5,000 pensions, free education LKG–PhD, river linking) are ideologically consistent and
+          resonate with Tamil identity voters, but fiscal feasibility is very low. With 0 seats expected, NTK serves as
+          a Tamil cultural pressure valve rather than a governing force.
+        </div>
+      </div>
+
+      <!-- Final Ranking -->
+      <div class="compare-table-wrap">
+        <table class="compare-table">
+          <thead>
+            <tr>
+              <th class="topic-col"># Rank</th>
+              <th style="text-align:left;padding:16px">Party</th>
+              <th style="text-align:center;padding:16px">Score</th>
+              <th style="text-align:left;padding:16px">Best For</th>
+              <th style="text-align:left;padding:16px">Biggest Risk</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="topic" style="color:#FFD700;font-size:20px">🥇</td>
+              <td style="color:var(--dmk);font-weight:700;padding:14px 20px">DMK Alliance</td>
+              <td style="text-align:center;padding:14px 20px;color:var(--dmk);font-weight:700;font-size:20px">74/100
+              </td>
+              <td style="padding:14px 20px;font-size:13px;color:#ccc">Balanced governance, welfare + economy +
+                infrastructure. Proven track record.</td>
+              <td style="padding:14px 20px;font-size:13px;color:#ccc">Fiscal burden of multiple welfare schemes;
+                anti-incumbency in urban pockets.</td>
+            </tr>
+            <tr>
+              <td class="topic" style="color:#C0C0C0;font-size:20px">🥈</td>
+              <td style="color:var(--tvk);font-weight:700;padding:14px 20px">TVK</td>
+              <td style="text-align:center;padding:14px 20px;color:var(--tvk);font-weight:700;font-size:20px">69/100
+              </td>
+              <td style="padding:14px 20px;font-size:13px;color:#ccc">Most innovative policy vision. AI governance,
+                youth-first. Perfect opposition voice.</td>
+              <td style="padding:14px 20px;font-size:13px;color:#ccc">Zero governance experience. Promises
+                unimplementable without majority. Seat conversion low.</td>
+            </tr>
+            <tr>
+              <td class="topic" style="color:#CD7F32;font-size:20px">🥉</td>
+              <td style="color:var(--aiadmk);font-weight:700;padding:14px 20px">AIADMK</td>
+              <td style="text-align:center;padding:14px 20px;color:var(--aiadmk);font-weight:700;font-size:20px">58/100
+              </td>
+              <td style="padding:14px 20px;font-size:13px;color:#ccc">Traditional governance continuity. TASMAC closure
+                resonates. Check on DMK.</td>
+              <td style="padding:14px 20px;font-size:13px;color:#ccc">Recycled promises, credibility deficit, weak
+                economic vision, split NDA alliance.</td>
+            </tr>
+            <tr>
+              <td class="topic" style="font-size:20px">4️⃣</td>
+              <td style="color:var(--ntk);font-weight:700;padding:14px 20px">NTK</td>
+              <td style="text-align:center;padding:14px 20px;color:var(--ntk);font-weight:700;font-size:20px">51/100
+              </td>
+              <td style="padding:14px 20px;font-size:13px;color:#ccc">Tamil cultural integrity, water policy, social
+                justice platform.</td>
+              <td style="padding:14px 20px;font-size:13px;color:#ccc">Fiscally unviable. Will win 0 seats. Ideological
+                without pragmatic implementation plan.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="ml-box" style="margin-top:24px">
+        <h3>🤖 ML Model + Manifesto Score = Final Composite</h3>
+        <p>Combined ranking using seat projection probability × manifesto score</p>
+        <div class="seat-bars" style="gap:14px">
+          <div class="seat-row">
+            <div class="seat-alliance" style="color:var(--dmk)">DMK+</div>
+            <div class="seat-track" style="height:36px">
+              <div class="seat-fill" style="width:85%; background:linear-gradient(90deg,var(--dmk),#ff6b9d);">
+                178 seats × 74pts manif. = 🏆 Best Path
+              </div>
+            </div>
+          </div>
+          <div class="seat-row">
+            <div class="seat-alliance" style="color:var(--tvk)">TVK</div>
+            <div class="seat-track" style="height:36px">
+              <div class="seat-fill" style="width:22%; background:linear-gradient(90deg,var(--tvk),#64b5f6);">
+                ~0–10 seats, 69pts
+              </div>
+            </div>
+          </div>
+          <div class="seat-row">
+            <div class="seat-alliance" style="color:var(--aiadmk)">AIADMK+</div>
+            <div class="seat-track" style="height:36px">
+              <div class="seat-fill" style="width:32%; background:linear-gradient(90deg,var(--aiadmk),#ffb74d);">
+                56 seats × 58pts manif.
+              </div>
+            </div>
+          </div>
+          <div class="seat-row">
+            <div class="seat-alliance" style="color:var(--ntk)">NTK</div>
+            <div class="seat-track" style="height:36px">
+              <div class="seat-fill" style="width:3%; background:var(--ntk);"></div>
+            </div>
+          </div>
+        </div>
+        <p style="margin-top:16px;font-size:12px;color:var(--sub)">
+          Data sources: The Hindu, Hindustan Times, IndiaToday, OneIndia, Lokpol Survey, ANS Survey,
+          Business Standard, NDTV ground reports. ML model: GBM (88.52% CV accuracy) + 4-survey
+          opinion ensemble. Election: April 23, 2026, Tamil Nadu.
+        </p>
+      </div>
+    </div>
+
+  </div><!-- /container -->
+
+  <script>
+    function showTab(id) {
+      document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+      document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+      document.getElementById(id).classList.add('active');
+      event.target.classList.add('active');
+      window.scrollTo({ top: 60, behavior: 'smooth' });
+    }
+  </script>
+</body>
+
+</html>
