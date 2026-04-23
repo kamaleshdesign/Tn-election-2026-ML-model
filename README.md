@@ -1,4 +1,4 @@
-# TN 2026 Election ML Prediction Engine
+# TN 2026 Election Prediction ML Engine
 
 Self-tuning ML pipeline predicting 2026 Tamil Nadu Assembly election outcomes across all 234 constituencies — combining historical data, live ECI scraping, opinion polls, and manifesto scoring.
 
