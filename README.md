@@ -46,23 +46,17 @@ TN 2026 election ml model/
 │   ├── chennai_ground_predictions.py      ← Chennai-specific model
 │   ├── scrape_tn.py                       ← ECI & news scraper utilities
 │   ├── format_candidates.py               ← candidate data formatter
-│   ├── finetune.py                        ← hyperparameter search
-│   └── inject_hybrid_model.py             ← notebook injection helper
+│   └── finetune.py                        ← hyperparameter search
 │
 ├── data/                                  ← raw inputs only
 │   ├── tn_elections_2026_data.csv         ← 2026 candidate master (234 seats)
-│   ├── tn_elections_formatted_candidates.csv
 │   └── constituency_history_raw.js        ← historical results 2001–2021
 │
 ├── results/                               ← all prediction outputs & logs
-│   ├── live_self_tuned_predictions.csv    ← live result-day projections
 │   ├── tn_2026_finetuned_final.csv        ← fine-tuned wave model output
-│   ├── tn_2026_final_v3_predictions.csv   ← hybrid v3 model output
-│   ├── tn_elections_2026_predictions.csv  ← base RF model output
-│   └── live_ingested_results.csv          ← last ECI live data cache
+│   └── tn_2026_final_v3_predictions.csv   ← hybrid v3 model output
 │
-├── models/                                ← serialized trained models
-│   └── model_cache.pkl                    ← cached ensemble (skips retrain)
+├── models/                                ← model cache, created on first run
 │
 ├── docs/                                  ← documentation & HTML outputs
 │   ├── assets/
@@ -71,8 +65,7 @@ TN 2026 election ml model/
 │   └── tn_2026_manifesto_comparison.html  ← interactive manifesto report
 │
 ├── scripts/                               ← notebooks & utility scripts
-│   ├── Modeltraining.ipynb
-│   └── organize_project.sh
+│   └── Modeltraining.ipynb
 │
 └── ui/                                    ← frontend React components
     └── remixed-71782a1c.tsx               ← manifesto comparison UI
@@ -119,7 +112,7 @@ python train_verify.py
 ## Model Results
 
 ### Model 1 — Base Random Forest
-> Features: age, criminal, incumbent, electors, party/alliance encoding · CV Accuracy: **98%**
+> Features: age, criminal, incumbent, electors, party/alliance encoding · Accuracy: **98%** on a proxy target (see [Actual Result](#actual-result-vs-predictions))
 
 | Alliance | Seats | Share |
 |---|---|---|
@@ -168,12 +161,34 @@ python train_verify.py
 
 | Model | TVK | SPA | NDA | CV Accuracy |
 |---|---|---|---|---|
-| Base Random Forest | 0 | 232 | 2 | ~98% |
+| Base Random Forest | 0 | 232 | 2 | ~98% (proxy target) |
 | Hybrid v3 (GBM+Survey+Manifesto) | 0 | 178 | 56 | ~91% |
 | Fine-Tuned HistGBM (TVK Wave) | **180** | 54 | 0 | ~86% |
 | Live Self-Tuned Ensemble | 0 | 153 | 81 | ~86% |
 
 > Majority mark: **118 seats**
+
+---
+
+## Actual Result vs Predictions
+
+Final seats from the [Election Commission of India](https://results.eci.gov.in/ResultAcGenMay2026/), with parties grouped into the alliances used above. "Seats off" adds up the difference in all three columns.
+
+| | TVK | SPA | NDA | Seats off |
+|---|---|---|---|---|
+| **Actual (May 2026)** | **108** | **73** | **53** | |
+| Base Random Forest | 0 | 232 | 2 | 318 |
+| Hybrid v3 | 0 | 178 | 56 | 216 |
+| Fine-Tuned HistGBM (TVK Wave) | 180 | 54 | 0 | 144 |
+| Live Self-Tuned Ensemble | 0 | 153 | 81 | 216 |
+
+**No model got the result right.** Only the TVK wave scenario had the correct largest party, and it overstated the win by 72 seats.
+
+### Why high accuracy did not mean a good forecast
+
+- **The 98% is not election accuracy.** The base model was trained to spot candidates whose party already held the seat (`is_proxy_winner`), because 2026 results did not exist yet. It learned the last election, not this one.
+- **A new party has no history.** TVK had never contested before, so models trained on 2001–2021 had nothing to learn from.
+- **The survey and manifesto weights were set by hand,** not learned from data.
 
 ---
 

@@ -9,3 +9,5 @@ gunicorn==19.9.0
 ipykernel
 uvloop
 httptools
+beautifulsoup4
+scrapling[fetchers]

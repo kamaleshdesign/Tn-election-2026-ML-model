@@ -1,10 +1,11 @@
 [project]
 name = "tn-2026-election-ml-model"
 version = "0.1.0"
-description = "Add your description here"
+description = "Machine learning forecasts for the 2026 Tamil Nadu Assembly election"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
+    "beautifulsoup4",
     "fastapi>=0.136.0",
     "gunicorn==19.9.0",
     "httptools>=0.7.1",
@@ -14,6 +15,7 @@ dependencies = [
     "pandas>=3.0.2",
     "scikit-learn>=1.8.0",
     "scipy>=1.17.1",
+    "scrapling[fetchers]",
     "uvicorn>=0.44.0",
     "uvloop>=0.22.1",
 ]
