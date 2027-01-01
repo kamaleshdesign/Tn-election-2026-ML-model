@@ -12,7 +12,7 @@ warnings.filterwarnings('ignore')
 # ── Step 1: Load Constituency History from local raw JS file ──────────────────
 print("Parsing constituency history ...")
 
-with open('constituency_history_raw.js', 'r', encoding='utf-8') as f:
+with open('../data/constituency_history_raw.js', 'r', encoding='utf-8') as f:
     content = f.read()
 
 # Use brace-balanced extraction to find the JSON object

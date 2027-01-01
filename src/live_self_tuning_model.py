@@ -265,6 +265,7 @@ def run():
         print("\n⚙️  Training fine-tuned ensemble model...")
         df_train = build_features(h_json, le_al, le_dist, dist_map)
         model = train_model(df_train)
+        os.makedirs(os.path.dirname(MODEL_CACHE), exist_ok=True)
         with open(MODEL_CACHE, 'wb') as f:
             pickle.dump(model, f)
         print("   Model cached for future runs.")

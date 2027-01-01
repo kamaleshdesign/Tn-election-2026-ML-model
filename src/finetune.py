@@ -13,7 +13,7 @@ print("  TN 2026 MODEL FINE-TUNING")
 print("=" * 70)
 
 # Load data
-with open('constituency_history_raw.js', 'r', encoding='utf-8') as f:
+with open('../data/constituency_history_raw.js', 'r', encoding='utf-8') as f:
     raw = f.read()
 start = raw.find('{', raw.find('TN_CONST_HISTORY'))
 depth, end = 0, start
